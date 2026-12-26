@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "name": "恢复原版 SKILL.md 与旧配置兼容",
+  "category": "技能维护",
+  "tags": [
+    "SKILL原版",
+    "legacy",
+    "--config",
+    "上标合并",
+    "字体继承"
+  ],
+  "findings": [
+    "微信记录找到 11-09 版 SKILL.md（2460行/110陷阱）恢复为主手册；9-29 writeback 版转 references/writeback-flow-0929.md",
+    "verify_revision --config 兼容旧 camelCase task.json（单文件模式），李先翠12/鲁振宇19/李小康26 全 PASS",
+    "Word 合并相邻上标 [2][3][4] 为一个 run：统计须取 run 内全部数字，仅取 digits[0] 会漏号",
+    "fontChecks 的 eastAsia 需走 run→段落样式→默认段落样式继承链"
+  ],
+  "artifacts": [],
+  "notes": "",
+  "recorded_at": "2026-12-27T01:23:28"
+}
