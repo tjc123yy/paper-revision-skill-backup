@@ -1,0 +1,262 @@
+{
+ "id": "2026-10-09-罗妍-罗妍-论文初稿批注版10-8",
+ "date": "2026-10-09",
+ "student": "罗妍",
+ "major": "计算机科学与技术",
+ "major_source": "explicit",
+ "level": "普通本科",
+ "ptype": null,
+ "source": "workspace-docx",
+ "docx": {
+  "name": "罗妍-论文初稿批注版10.8_已修改.docx",
+  "bytes": 1552581,
+  "sha256": "99d39889d0a969893f20eef4ddecf6eb45944a4501051f084218c03d83439f31"
+ },
+ "comment_count": 21,
+ "comments": [
+  {
+   "id": "0",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:08:11Z",
+   "text": "精简论述，删除重复论述。-保留每节第一段技术介绍 + 最后一段 \"二者结合怎么用\"中间那些 \"在本系统中，XX 技术承担着 XX 职责……\" 的套话全部删掉",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 9
+  },
+  {
+   "id": "1",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:12:45Z",
+   "text": "后两段重复，建议后两段删除或者精简合并到第一段",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 6
+  },
+  {
+   "id": "2",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:21:50Z",
+   "text": "",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "未分类",
+   "category_id": "uncategorized",
+   "category_score": 0
+  },
+  {
+   "id": "3",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:23:00Z",
+   "text": "与第一段重复，建议删除",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 4
+  },
+  {
+   "id": "4",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:23:39Z",
+   "text": "第四章数据库设计里已经专门讲了索引设计，这里不用提前展开。",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "数据支撑",
+   "category_id": "data_support",
+   "category_score": 2
+  },
+  {
+   "id": "5",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:24:25Z",
+   "text": "前面 MyBatis-Plus 那段已经提到 \"通过参数绑定避免字符串拼接带来的注入风险\"，这里又说一遍。删除",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 2
+  },
+  {
+   "id": "6",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:25:10Z",
+   "text": "与前面一段意思相同，删除",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 2
+  },
+  {
+   "id": "7",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:32:19Z",
+   "text": "建议下面的用例图介绍里面增加亮点：这个角色有哪些核心用例用例之间的前置条件是什么（比如 \"提交租赁申请\" 前必须先登录、必须先浏览到房源）",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "用例说明",
+   "category_id": "usecase_desc",
+   "category_score": 24
+  },
+  {
+   "id": "8",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:36:27Z",
+   "text": "“注册账号和密码”后面没有箭头回到主流程。注册完应该回到 \"输入账号密码\" 那一步，但图上断了",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "流程图缺陷",
+   "category_id": "flowchart_defect",
+   "category_score": 13
+  },
+  {
+   "id": "9",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:38:27Z",
+   "text": "这个图画的不对，需要重新画。需要和你正文当中第三章、第四章、第五章写的业务规则保持一致无核心环节--管理员审核。你写的租赁流程是：租客提交申请 → 管理员审核→ 通过则生成合同 + 房源置为已出租 / 驳回则记录意见。但图里画的是：填写租赁信息 → 判断信息填对了 → 直接租赁成功。完全没有管理员审核这一步，这可是你论文里说的 \"核心流程\"流程断裂：和上面一样，\"用户是否登录\" 判断为 N 后走到 \"输入账号密码登录\"，但这个框画完之后没有箭头连回主流程，和图 3-4 一样的毛病。结论不准确：图里写 \"租赁成功页面跳转\"，但实际上提交申请后只是 \"等待审核\"，不是 \"租赁成功\"。",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "流程图缺陷",
+   "category_id": "flowchart_defect",
+   "category_score": 17
+  },
+  {
+   "id": "10",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T08:58:47Z",
+   "text": "",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "未分类",
+   "category_id": "uncategorized",
+   "category_score": 0
+  },
+  {
+   "id": "11",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:45:04Z",
+   "text": "漏了“收藏”功能\"房源图片\" 不该和 \"房源管理\" 并列。现在图里 \"房源管理\" 和 \"房源图片\" 是同级的两个框。但按你正文的说法，房源图片是挂在房源下面的（\" 房源模块负责房源信息维护、状态控制和图片关联\"），应该是房源管理的子模块，而不是并列关系。没有体现按角色分组：房屋出租管理系统和下面的功能模块之间建议加上“用户端（租客）、房东端和管理员端”，然后下面功能再根据这三个角色分。用户端：注册登录、房源浏览、我的收藏、预约看房、租赁申请、合同查看、留言咨询。房东端：房源管理、房源图片、预约处理、合同查看、留言回复。管理员端：用户管理、房源审核、申请审核、合同管理、留言管理、公告管理",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "图表一致",
+   "category_id": "figure_table",
+   "category_score": 15
+  },
+  {
+   "id": "12",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T08:58:53Z",
+   "text": "与上面的重复",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 2
+  },
+  {
+   "id": "13",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:54:45Z",
+   "text": "建议每个表都要有简单的介绍。",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "表说明",
+   "category_id": "table_intro",
+   "category_score": 10
+  },
+  {
+   "id": "14",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:55:13Z",
+   "text": "实体联系图画的不对。实体缺少了三个，实体间的联系是什么都没有体现自己去搜一下实体联系图是怎么画的",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "概念与理论",
+   "category_id": "concept_theory",
+   "category_score": 2
+  },
+  {
+   "id": "15",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T09:06:51Z",
+   "text": "字体不对",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "字体问题",
+   "category_id": "font_wrong",
+   "category_score": 4
+  },
+  {
+   "id": "16",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T10:05:20Z",
+   "text": "数据库前后不一致。你前面第二章的技术大篇幅讲 MySQL（表 4-2 标题也是 MySQL），但是第五章的开放环境是H2 关系数据库并以 MySQL 兼容模式运行。前面说用 MySQL，结果实际跑的是 H2。建议在开发环境那段补一句说明，比如：开发阶段采用 H2 内存数据库以 MySQL 兼容模式运行，便于快速启动演示；生产环境可切换为 MySQL 8.0，建表语句无需修改。第二章讲 MyBatis，代码里用 MyBatis-Plus。这个不算错（MyBatis-Plus 是 MyBatis 的增强），但第二章标题写的是 \"MyBatis-Plus 与 MySQL\"，内容里却有一段 \"MyBatis 框架作为连接业务逻辑与数据库的核心组件\"，表述上要统一一下口径。",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "逻辑一致",
+   "category_id": "logic_consistency",
+   "category_score": 5
+  },
+  {
+   "id": "17",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T10:08:32Z",
+   "text": "截图数量多但文字说明略薄。第五章有 15 张系统截图（图 5-1 到 5-15），每张图下面只有一句话说明。建议每张图下面补一句关键操作点，比如：图 5-3 房源列表：补充 \"筛选条件支持关键词、区域、户型、租金区间组合查询，分页每页 2 条演示\"图 5-12 申请审核：补充 \"点击 ' 通过并生成合同 ' 后，系统自动写入合同记录并将房源置为已出租\"",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "图表一致",
+   "category_id": "figure_table",
+   "category_score": 16
+  },
+  {
+   "id": "18",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T10:24:17Z",
+   "text": "表格里 \"实际结果\" 列已经全填了 \"通过\"你把这句话删除",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "内容删减",
+   "category_id": "content_removal",
+   "category_score": 2
+  },
+  {
+   "id": "19",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T10:25:27Z",
+   "text": "没有具体数据，建议加一个小表格，类似这样",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "数据支撑",
+   "category_id": "data_support",
+   "category_score": 6
+  },
+  {
+   "id": "20",
+   "author": "龚婷婷 [2]",
+   "date": "2026-10-08T10:23:16Z",
+   "text": "你前面表6-1中列的是25条测试用例，这里又变成了32条，不相等",
+   "origin": "docx-comment",
+   "source_file": "源备份.docx",
+   "category": "用例条数一致",
+   "category_id": "case_count",
+   "category_score": 8
+  }
+ ],
+ "origin_counts": {
+  "docx-comment": 21
+ },
+ "commentMarkers": {
+  "commentRangeStart": 16,
+  "commentRangeEnd": 16,
+  "commentReference": 21
+ },
+ "verification": {
+  "exit": 0,
+  "passed": true
+ },
+ "notes": "21条批注：第二章去重精简、用例图补前置条件、重绘图3-4/3-5/4-1/4-2、每表补介绍、ER图补9实体与联系、开发环境补H2/MySQL口径、15张截图补关键操作点、新增表6-2响应时间、统一测试用例数25条；发现 LibreOffice 1.5倍行距行高约为Word两倍（46.8pt vs 23.4pt），目录页码需先在测量副本上把行距钉成468twips精确值再测，并用 docProps/app.xml 的 Pages 与导师缓存目录校验"
+}

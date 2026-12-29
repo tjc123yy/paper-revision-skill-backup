@@ -1,0 +1,5 @@
+{
+  "_comment": "语料来源配置。平台 DB 为只读导入，缺失时自动跳过，不影响技能本地语料。",
+  "platform_db": "C:\\Users\\Tang\\Desktop\\论文生产-论文修改一体交付系统\\platform\\data\\platform.db",
+  "workspace_root": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-08-王丹-王丹-论文-已修改",
+  "date": "2026-10-08",
+  "student": "王丹",
+  "major": "法学",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "王丹-论文_已修改.docx",
+    "bytes": 35081,
+    "sha256": "7104475d07f64c414c7888f833a973f3bf71f0450145edfdb73c8770adcd83a5"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "王丹论文需要修改   这篇论文属于\"基础不错、但被形式问题拖累\"的类型。内容上选题务实、逻辑链条完整（规则概述→现状→问题→对策层层递进），\"运行支配+运行利益\"这条教义学主线贯穿得比较好，问题与对策的一一对应在同类论文里属于做得规范的。但目前状态下不建议直接提交：结构编号与模板不符、正文超字数上限、封皮缺项、参考文献格式混乱这四条，任何一条在形式审查环节都可能被打回来。论文先调结构（去绪论、结论标题，重排章号）→再压字数（重点砍国内外研究现状）→补封皮、修文献格式、",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 5
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "结构去绪论/结论编号并重排章号；正文11300→9422字；封面四项留空待补；14条文献按GB/T7714重排；修复.doc转换产生的页脚死域；目录缓存页码按实测回写"
+}

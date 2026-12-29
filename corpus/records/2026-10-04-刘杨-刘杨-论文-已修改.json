@@ -1,0 +1,97 @@
+{
+  "id": "2026-10-04-刘杨-刘杨-论文-已修改",
+  "date": "2026-10-04",
+  "student": "刘杨",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "刘杨-论文_已修改.docx",
+    "bytes": 3318224,
+    "sha256": "e03d409298342682a44b32757594351cba0a47a4520446aefbef519d30944c30"
+  },
+  "comment_count": 6,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "论文中全是“奶牛养殖管理系统”而本文题目是“青丰禾润奶牛场智能养殖管理系统”请全文替换",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "措辞修改",
+      "category_id": "wording_change",
+      "category_score": 2
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "参考文献太老旧，请查找与论文相关的近5年的参考文献进行替换，并重新引用",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "找好参考文献后重新写国内外研究现状部分内容",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 5
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "论文系统截图中没有看到“青丰禾润奶牛场智能养殖管理系统”这些标识，可以在系统界面的坐上角或者右上角加上“青丰禾润奶牛场”的标识，防止论文的系统是随便套的",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 2
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "论文系统截图中的日期太老旧，改成近半年的时间，截图中的人名改成论文作者，用户账号改成学号，截图中的地址改成巴音郭楞蒙古自治州",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 2
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "建议先把系统做出来，然后替换截图，这样方便些，系统中的素材可以自行在网上查找",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 6
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按6条意见修改：系统名全文替换、近5年文献20条并重写国内外研究现状、34张截图加青丰禾润奶牛场标识并改日期/人名/学号/地址（巴音郭楞蒙古自治州）"
+}

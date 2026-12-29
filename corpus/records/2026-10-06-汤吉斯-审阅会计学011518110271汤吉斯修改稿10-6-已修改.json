@@ -1,0 +1,152 @@
+{
+  "id": "2026-10-06-汤吉斯-审阅会计学011518110271汤吉斯修改稿10-6-已修改",
+  "date": "2026-10-06",
+  "student": "汤吉斯",
+  "major": "会计学",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "审阅会计学011518110271汤吉斯修改稿10.6_已修改.docx",
+    "bytes": 202475,
+    "sha256": "0aa4010a09097e1ecfb7b44ab5e156c1af2f78848664cf5d277601c198f6a64b"
+  },
+  "comment_count": 11,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "用最新日期",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 2
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "用最新时间，与封面页时间一致",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "用最新时间，与封面页时间保持一致",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 2
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "页面设置要求：页面设置。正文版面设置基本限定值如下：页边距为上3cm、下2.5㎝、左2.5cm、右2cm；正文字体为小四号宋体；全部文本的基本行间距统一设为1.25倍，部分地方按本规范的特殊要求处理。页眉设置。页眉统一标示“中南财经政法大学2026届本科生毕业论文（设计）”字样，小五号字，宋体，居中，“届次”必须用阿拉伯数码字标示。封面不设页眉。页脚设置。论文正文的页脚，从“导论”部分开始，直到“后记”部分为止，连续采用“1”、“2”、“3”……等阿拉伯数字顺序编号标示页码，左右各加一连字符“-”，小五号字，宋体，如“-1-”（可自动插入），居中排列。此外，“作者声明”与“论文（设计）题目及署名”不设页脚，“中文摘要及关键词”、“外（英）文摘要及关键词”和“目录”的页脚设置要求均同正文，但各自起序，互不连续。请按上述要求，全面修改本文的页眉、页码，页边距及行间距。",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "页面与页码",
+      "category_id": "page_layout",
+      "category_score": 18
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "正文引用观点，采用“作者（年份）”格式，即张三（2025），请按此要求，对文献综述中，所有引用处格式进行修改。",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 4
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "注释要求，每一页单独编号 ，不连续编号。具体规定如下：注释用法和格式。论文中的注释一律采用随文加注的方式，运用脚注形式标注。在正文中需要注释的句子结尾处用①②③……样式的数字编排序号，以“上标”字体标示在需要注释的句子末尾。在当页下部书写脚注内容。脚注的序号按页编排，不同页的脚注序号不需要连续。注释的内容用小五号宋体。注释中凡是涉及引用相关文献时，其标示内容及格式规范与后述参考文献的要求相同。请按此要求，对全文所有注释序号进行修改",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "以注释形式交待出处",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "补充出处",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "以注释形式补充出处",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "以注释形式交待出处",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "参考文献格式不对。列示顺序。主要参考文献列示顺序为中文在前，外文在后，著作在前，论文在后。中文文献按第一作者姓氏的拼音增序排列，外文文献按第一作者名的字母增序排列，第一作者相同的文献则按发表时间增序排列。 列示格式。主要参考文献的字号一律用五号宋体。各条参考文献首行缩进两个字符后列序号，序号在方括号（即“[ X ]”）内列示，括号后空一格，再接相应的文献信息。一项文献的信息列示超过一行时，应“悬挂缩进”两个字符。中文文献各要素之间的小圆点宜用全角状态下的圆点符号（即“．”），外文文献中的论题宜用斜体标示。",
+      "origin": "txt",
+      "source_file": "批注意见汇总.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 8
+    }
+  ],
+  "origin_counts": {
+    "txt": 11
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": ""
+}

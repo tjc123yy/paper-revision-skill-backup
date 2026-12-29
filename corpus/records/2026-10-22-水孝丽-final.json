@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-22-水孝丽-final",
+  "date": "2026-10-22",
+  "student": "水孝丽",
+  "major": "会计学",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "案例研究",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "final.docx",
+    "bytes": 59462,
+    "sha256": "76c553c5caf9b47e9a8330041aaeafe6448caca47272a81ab0fb8d1c7a6749e6"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按导师4条批注重写：新增理论基础章与创新不足/研究不足展望两节；现状与问题按客观表现/不良后果分离重构；引入海澜之家2022-2024年报数据与2张三线表；统一国开页边距与目录样式"
+}

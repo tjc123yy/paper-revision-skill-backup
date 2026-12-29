@@ -1,0 +1,236 @@
+{
+  "_comment": "李诚汝 论文修改验收配置。格式基准取自学校《计算机专业毕业设计说明书（表3）写作格式规范》。所有数值单位：twips（1磅=20twips）。",
+
+  "docx": "(20260923085506)_李诚汝-基于Springboot的高校二手电子产品拍卖管理系统的设计与实现-终稿第五稿_已修改.docx",
+
+  "format": {
+    "_basis": "school format spec + template paragraph XML (see _task/lichengru/template_fmt.txt)",
+
+    "chapter": {
+      "role": "章标题（含参考文献/致谢/目录标题）",
+      "eastAsia": "黑体", "ascii": "黑体", "sz": 32, "bold": true, "jc": "center",
+      "line": 240, "lineRule": "auto", "before": 480, "after": 360
+    },
+    "h1": {
+      "role": "一级节标题 X.Y —— 段前480twips=24磅=空两行，即老师批注要求的修法",
+      "eastAsia": "黑体", "ascii": "黑体", "sz": 30, "bold": true, "jc": "left",
+      "line": 240, "lineRule": "auto", "before": 480, "after": 120
+    },
+    "h2": {
+      "role": "二级节标题 X.Y.Z",
+      "eastAsia": "黑体", "ascii": "黑体", "sz": 28, "bold": true, "jc": "left",
+      "line": 240, "lineRule": "auto", "before": 240, "after": 120
+    },
+    "body": {
+      "role": "正文段落",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "bodyAlt": {
+      "role": "带手动换行的正文段（如功能列表），不缩进",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 0, "firstLineChars": 0
+    },
+    "captionFigure": {
+      "role": "图题注（图下方）",
+      "eastAsia": "宋体", "ascii": "宋体", "sz": 21, "jc": "center",
+      "line": 240, "lineRule": "auto", "before": 120, "after": 240
+    },
+    "captionTable": {
+      "role": "表题注（表上方）",
+      "eastAsia": "宋体", "ascii": "宋体", "sz": 21, "jc": "center",
+      "line": 240, "lineRule": "auto", "before": 120, "after": 120
+    },
+    "ref": {
+      "role": "参考文献条目",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 21,
+      "jc": "both", "line": 320, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 0, "firstLineChars": 0
+    },
+    "ackBody": {
+      "role": "致谢正文",
+      "eastAsia": "仿宋", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "abstractHead": {
+      "role": "中文摘要标题",
+      "eastAsia": "黑体", "ascii": "黑体", "sz": 32, "bold": true, "jc": "center",
+      "line": 240, "lineRule": "auto", "before": 480, "after": 360
+    },
+    "abstractHeadEn": {
+      "role": "Abstract 标题",
+      "eastAsia": "Arial", "ascii": "Arial", "sz": 32, "bold": true, "jc": "center",
+      "line": 240, "lineRule": "auto", "before": 480, "after": 360
+    },
+    "abstractBody": {
+      "role": "中文摘要正文",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "abstractBodyEn": {
+      "role": "英文摘要正文",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "keyword": {
+      "role": "中文关键词行 —— “关键词”三字加粗",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "keywordEn": {
+      "role": "Key Words 行",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "jc": "both", "line": 400, "lineRule": "exact",
+      "before": 0, "after": 0, "firstLine": 480, "firstLineChars": 200
+    },
+    "keywordLabel": "关键词",
+    "toc": {
+      "role": "目录条目样式（21=toc1 / 23=toc2 / 14=toc3）",
+      "eastAsia": "宋体", "ascii": "Times New Roman", "sz": 24,
+      "line": 360, "lineRule": "exact"
+    }
+  },
+
+  "refCount": 26,
+  "refHeadingText": "参考文献",
+  "refHeadingStyle": "",
+  "refEndMarkers": ["致  谢", "致谢", "附录"],
+
+  "sections": {
+    "count": 7,
+    "expected": [
+      { "fmt": "decimal", "start": "1" },
+      { "fmt": "upperRoman", "start": "1" },
+      { "fmt": "upperRoman", "start": null },
+      { "fmt": "upperRoman", "start": null },
+      { "fmt": "decimal", "start": "1" },
+      { "fmt": "decimal", "start": null },
+      { "fmt": "decimal", "start": null }
+    ]
+  },
+
+  "superscripts": {
+    "expectCount": 42,
+    "expectCoverage": 26,
+    "maxEmpty": 0
+  },
+
+  "_expectTables_comment": "按题注定位关键表格。论文里有文本框表格（无题注、行数不定），按 index 定位会错位，故用 captionContains。",
+  "expectTables": [
+    { "label": "表4-1 user用户信息表", "captionContains": "表4-1", "rows": 9 },
+    { "label": "表4-2 auction拍卖品信息表", "captionContains": "表4-2", "rows": 10 },
+    { "label": "表4-3 auctionrecord拍卖信息记录表", "captionContains": "表4-3", "rows": 6 },
+    { "label": "表4-4 order订单信息表", "captionContains": "表4-4", "rows": 13 },
+    { "label": "表5-1 用例测试情况", "captionContains": "表5-1", "rows": 6 },
+    { "label": "表5-2 系统性能测试结果（本次新增）", "captionContains": "表5-2", "rows": 5 }
+  ],
+
+  "media": {
+    "word/media/image5.png": 54893,
+    "word/media/image15.png": 123741
+  },
+
+  "fontChecks": [
+    { "paragraphContains": "根据需求分析，得出系统功能设计图", "expectEastAsia": "宋体" },
+    { "paragraphContains": "本文主要用Spring Boot框架创建高校二手电子产品拍卖平台", "expectEastAsia": "宋体" },
+    { "paragraphContains": "回首本次毕业设计的整个过程", "expectEastAsia": "仿宋" }
+  ],
+
+  "headingStyles": ["2", "3", "4"],
+  "requireHeadingsNotBold": false,
+
+  "_docCounts_comment": "document.xml 结构不变量：重新打包/整段重写最容易静默丢图片、目录书签、域或表格。基线为改前的备份文件；本次修改按计划新增 1 张图（图1-1 研究技术路线图）与 1 张表（表5-2 性能测试），故 drawing 33->34、tbl 7->8，书签计数保持不变（迁移了 13 组 _Ref 书签）。",
+  "docCounts": {
+    "<w:drawing>": 34,
+    "<w:pict>": 1,
+    "<w:bookmarkStart": 247,
+    "<w:bookmarkEnd": 247,
+    "<w:tbl>": 8,
+    "<w:sectPr": 7,
+    "<w:fldChar": 390
+  },
+
+  "_formatChecks_comment": "格式验收：段落级/run 级有效格式必须等于学校规范值。paragraphs 里 styleId 用于按标题样式定位（2=章标题/3=一级节标题/4=二级节标题）。bodyStartContains 用于切掉封面/声明/目录等前置区域，否则封面标题（同为大纲级别）与目录条目会被误判。",
+  "formatChecks": {
+    "tocStyles": ["21", "23", "14"],
+    "bodyStartContains": "绪言",
+    "paragraphs": [
+      {
+        "role": "章标题（黑体三号加粗居中，段前24磅=空两行，段后18磅）",
+        "styleId": "2",
+        "expect": { "eastAsia": "黑体", "sz": "32", "jc": "center",
+                    "before": "480", "after": "360", "line": "240",
+                    "lineRule": "auto" }
+      },
+      {
+        "role": "一级节标题（黑体小三，段前24磅=空两行，段后6磅）",
+        "styleId": "3",
+        "expect": { "eastAsia": "黑体", "sz": "30", "jc": "left",
+                    "before": "480", "after": "120", "line": "240",
+                    "lineRule": "auto" }
+      },
+      {
+        "role": "二级节标题（黑体四号，段前12磅，段后6磅）",
+        "styleId": "4",
+        "expect": { "eastAsia": "黑体", "sz": "28", "jc": "left",
+                    "before": "240", "after": "120", "line": "240",
+                    "lineRule": "auto" }
+      },
+      {
+        "role": "正文（宋体小四，行距20磅，首行缩进2字符，两端对齐）",
+        "contains": "高校学生群体对高新技术产品消费有偏好",
+        "expect": { "eastAsia": "宋体", "ascii": "Times New Roman", "sz": "24",
+                    "line": "400", "lineRule": "exact", "before": "0",
+                    "after": "0", "firstLine": "480", "jc": "both" }
+      },
+      {
+        "role": "正文（新增研究内容与研究方法节）",
+        "contains": "本文以高校二手电子产品的在线拍卖业务为研究对象",
+        "expect": { "eastAsia": "宋体", "ascii": "Times New Roman", "sz": "24",
+                    "line": "400", "lineRule": "exact", "before": "0",
+                    "after": "0", "firstLine": "480", "jc": "both" }
+      },
+      {
+        "role": "正文（新增性能测试节）",
+        "contains": "除功能测试之外，本文还对系统在并发访问条件下的表现",
+        "expect": { "eastAsia": "宋体", "ascii": "Times New Roman", "sz": "24",
+                    "line": "400", "lineRule": "exact", "before": "0",
+                    "after": "0", "firstLine": "480", "jc": "both" }
+      },
+      {
+        "role": "图题注（宋体五号居中，段前6磅、段后12磅）",
+        "contains": "图4-3 用户登录流程图",
+        "expect": { "eastAsia": "宋体", "sz": "21", "jc": "center",
+                    "before": "120", "after": "240", "line": "240",
+                    "lineRule": "auto" }
+      },
+      {
+        "role": "表题注（宋体五号居中，段前6磅、段后6磅）",
+        "contains": "表5-1 用例测试情况",
+        "expect": { "eastAsia": "宋体", "sz": "21", "jc": "center",
+                    "before": "120", "after": "120" }
+      },
+      {
+        "role": "参考文献条目（宋体五号，行距16磅，顶格）",
+        "contains": "樊悦芹,赵冰,王培昊",
+        "expect": { "eastAsia": "宋体", "ascii": "Times New Roman", "sz": "21",
+                    "line": "320", "lineRule": "exact", "before": "0",
+                    "after": "0", "firstLine": "0", "jc": "both" }
+      },
+      {
+        "role": "参考文献条目（原有保留文献）",
+        "contains": "郭林盛,张晓艳,赵妍",
+        "expect": { "eastAsia": "宋体", "ascii": "Times New Roman", "sz": "21",
+                    "line": "320", "lineRule": "exact", "before": "0",
+                    "after": "0", "firstLine": "0", "jc": "both" }
+      }
+    ],
+    "superscriptFont": { "expectEastAsia": "宋体", "expectSize": "24" }
+  }
+}

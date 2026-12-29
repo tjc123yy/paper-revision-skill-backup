@@ -1,0 +1,86 @@
+{
+  "id": "2026-10-20-程相安-src",
+  "date": "2026-10-20",
+  "student": "程相安",
+  "major": "工商企业管理",
+  "major_source": "explicit",
+  "level": "专科",
+  "ptype": "案例研究",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "src.docx",
+    "bytes": 84887,
+    "sha256": "e5c045f90a847106cb1b8e34bd6480128f6dc5ac58579deca911166fc9e30b60"
+  },
+  "comment_count": 5,
+  "comments": [
+    {
+      "id": "4",
+      "author": "Administrator",
+      "date": "2026-10-20T10:43:00Z",
+      "text": "专科论文不需要这么深入，简单一段引言即可",
+      "origin": "docx-comment",
+      "source_file": "src.docx",
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "5",
+      "author": "Administrator",
+      "date": "2026-10-20T10:44:00Z",
+      "text": "移到下一部分开头",
+      "origin": "docx-comment",
+      "source_file": "src.docx",
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "6",
+      "author": "Administrator",
+      "date": "2026-10-20T10:44:00Z",
+      "text": "标题太简单重复，把各个方面的问题提炼成标题，让人一目了然，比如你每个问题的第一句话，不就是问题本身吗",
+      "origin": "docx-comment",
+      "source_file": "src.docx",
+      "category": "标题格式",
+      "category_id": "title_format",
+      "category_score": 2
+    },
+    {
+      "id": "7",
+      "author": "Administrator",
+      "date": "2026-10-20T10:46:00Z",
+      "text": "同上",
+      "origin": "docx-comment",
+      "source_file": "src.docx",
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "8",
+      "author": "Administrator",
+      "date": "2026-10-20T10:46:00Z",
+      "text": "同上",
+      "origin": "docx-comment",
+      "source_file": "src.docx",
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    }
+  ],
+  "origin_counts": {
+    "docx-comment": 5
+  },
+  "commentMarkers": {
+    "commentRangeStart": 5,
+    "commentRangeEnd": 5,
+    "commentReference": 5
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按要求压缩正文至约4000字（原7655字），绪论三小节合并为一段引言，公司概况移至第三部分开头，问题/成因/对策三组二级标题改为提炼式双段标题，清除5条批注"
+}

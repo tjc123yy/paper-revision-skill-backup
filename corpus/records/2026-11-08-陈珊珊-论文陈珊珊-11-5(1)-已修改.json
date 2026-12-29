@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-08-陈珊珊-论文陈珊珊-11-5(1)-已修改",
+  "date": "2026-11-08",
+  "student": "陈珊珊",
+  "major": "会计学",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": "问题对策型",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "论文陈珊珊-11.5(1)_已修改.docx",
+    "bytes": 218046,
+    "sha256": "4a0abd7893345e41de07bb44d8d9de0550e1eaf78b1dfa5eefcd8958682e3e0a"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "导师5条批注：绪论前补引言（标题+2段）；五要素现状节加图1资金流转示意图+表1三线表（含表下资料来源标注[13]-[16]）；结论3段压成2段；删文末整套评审表；清除批注并Word刷新TOC。最终验收21项全PASS，覆盖率PASS，Word 24页。"
+}

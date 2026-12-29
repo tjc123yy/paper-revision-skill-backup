@@ -1,0 +1,64 @@
+{
+  "id": "2026-09-29-王丽芸-王丽芸",
+  "date": "2026-09-29",
+  "student": "王丽芸",
+  "major": "电气工程及其自动化",
+  "major_source": "cover",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "王丽芸.docx",
+    "bytes": 148744,
+    "sha256": "698bfd2f083a6f8a0804f2a1477598351d82ada1b6c58a4dbf5d199db9b177c6"
+  },
+  "comment_count": 3,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "英文摘要，关键词重新写",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 9
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "参考文献必须近5年，真实知网可查的，目前的参考文献是虚假的",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 6
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "参考文献需要在正文中引用",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    }
+  ],
+  "origin_counts": {
+    "txt": 3
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按意见完成：英文摘要与关键词据中文摘要重写；12 条伪造参考文献替换为已核验真实文献（编号按正文首次引用顺序）；正文插入 14 处上标引用覆盖 1-12；另写入 updateFields。输出 王丽芸_已修改.docx，原文件未改动。"
+}

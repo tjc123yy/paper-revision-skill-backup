@@ -33,7 +33,7 @@ import corpus_lib as C
 
 PENDING_FILE = os.path.join(C.CORPUS_DIR, 'pending_vision.json')
 SKIP_DIRS = {'.preview', '.runtime', '123-repo', 'paper-revision',
-             '_task', '_task_学生Q', '_work', 'tpl', 'output', 'corpus'}
+             '_task', '_task_金兴', '_work', 'tpl', 'output', 'corpus'}
 
 
 def print_report(res):

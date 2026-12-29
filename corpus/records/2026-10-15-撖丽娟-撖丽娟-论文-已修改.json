@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-15-撖丽娟-撖丽娟-论文-已修改",
+  "date": "2026-10-15",
+  "student": "撖丽娟",
+  "major": "学前教育",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "撖丽娟-论文_已修改.docx",
+    "bytes": 574583,
+    "sha256": "6fb0e464785964c301c8d2cf093d0d37ce956381b5f2eb7d7fc3467893828732"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "帮我的论文找12个真实知网可查的文献，删去论文原有引用，重新按顺序引用新文献，每个文献只引用一次",
+      "origin": "txt",
+      "source_file": "意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "12条文献全量替换+顺序上标引用；发现LibreOffice楷体PDF子集化漏字"
+}

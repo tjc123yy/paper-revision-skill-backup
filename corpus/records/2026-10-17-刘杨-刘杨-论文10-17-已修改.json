@@ -1,0 +1,427 @@
+{
+  "id": "2026-10-17-刘杨-刘杨-论文10-17-已修改",
+  "date": "2026-10-17",
+  "student": "刘杨",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "刘杨-论文10.17_已修改.docx",
+    "bytes": 3399539,
+    "sha256": "a6ab74136dcfb4b7dbc2464230c4e9df870147ce9042e8fd34ab4bec20d3368d"
+  },
+  "comment_count": 36,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "存在问题及修改意见",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 9
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "一、摘要与关键词",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 8
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "摘要：摘要部分提到 “运用 SpringBoot 框架技术，应用 Tomact 服务器”，Tomact 存在拼写错误，应为 Tomcat；摘要对系统创新点描述不足，大多只罗列功能，应当简要说明系统解决了传统养殖哪些痛点。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 10
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "修改建议：修正错别字；补充说明本系统针对中小型奶牛场人工台账管理效率低、饲料库存管控难、疾病用药记录零散等问题。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "文字校对",
+      "category_id": "proofreading",
+      "category_score": 5
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "关键词：可以适当补充SpringBoot，让关键词和正文技术栈对应。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 10
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "二、绪论部分",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 6
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "国内外研究现状：国内文献综述内容尚可，但国外研究现状缺失，整篇没有对国外智慧奶牛养殖管理系统的研究情况进行阐述，是明显缺项。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 13
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "修改建议：补充一小段国外研究现状，简述国外奶牛养殖信息化系统发展情况。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 4
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "论文组织架构：部分语句口语化，如 “从设置题目到完成开发设计的过程，用了什么开发工具和动态代码”，学术表述不规范。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 5
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "修改建议：改写为书面学术语言，简要概括每一章的研究内容，去掉口语化表达。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 3
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "三、相关理论和技术",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 9
+    },
+    {
+      "id": "op12",
+      "author": null,
+      "text": "B/S 模式章节表述混乱，语句不通顺，部分逻辑描述模糊，没有清晰说明三层架构各自在本系统中如何落地。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 4
+    },
+    {
+      "id": "op13",
+      "author": null,
+      "text": "修改建议：重写 B/S 模式段落，结合本系统说明：浏览器作为表示层，SpringBoot 服务为业务层，MySQL 作为数据层。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 15
+    },
+    {
+      "id": "op14",
+      "author": null,
+      "text": "技术介绍只简单介绍概念，缺少和本项目的结合，只是单纯介绍技术，没有说明为什么本项目选用该技术。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 4
+    },
+    {
+      "id": "op15",
+      "author": null,
+      "text": "修改建议：每一项技术介绍末尾增加 12 句话，说明选用该技术对于奶牛养殖管理系统的优势。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 4
+    },
+    {
+      "id": "op16",
+      "author": null,
+      "text": "四、系统分析",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 6
+    },
+    {
+      "id": "op17",
+      "author": null,
+      "text": "可行性分析：经济可行性、法律可行性内容过于简略，文字偏空洞，没有结合项目实际。经济可行性可以简述开发成本、后期运维成本；法律可行性说明数据隐私、版权合规。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op18",
+      "author": null,
+      "text": "非功能需求：语句不通顺，“必须确保系统的最大运行时间小于 5 秒和 3 秒” 表述矛盾，性能指标描述混乱。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "需求分析",
+      "category_id": "requirements",
+      "category_score": 13
+    },
+    {
+      "id": "op19",
+      "author": null,
+      "text": "修改建议：重新整理非功能需求，划分响应时间、安全性、易用性、兼容性；例如页面响应时间≤35 秒，支持主流浏览器，数据安全备份等。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "需求分析",
+      "category_id": "requirements",
+      "category_score": 19
+    },
+    {
+      "id": "op20",
+      "author": null,
+      "text": "五、系统设计",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 6
+    },
+    {
+      "id": "op21",
+      "author": null,
+      "text": "ER 实体图只展示单个实体，缺少整体 ER 图（实体联系图），没有画出实体之间关联关系（用户奶牛、奶牛用药记录、饲料出入库等关联）。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 2
+    },
+    {
+      "id": "op22",
+      "author": null,
+      "text": "修改建议：补充完整总 ER 图，体现各实体之间一对多关系。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 2
+    },
+    {
+      "id": "op23",
+      "author": null,
+      "text": "数据库逻辑设计：部分字段长度设置不合理，头像使用 longtext 类型存储，数据库不建议直接存图片，一般存图片访问路径；部分字段命名大小写混杂。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 18
+    },
+    {
+      "id": "op24",
+      "author": null,
+      "text": "修改建议：头像字段存储图片 url 路径，调整字段类型；统一字段大小写书写规范。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 7
+    },
+    {
+      "id": "op25",
+      "author": null,
+      "text": "六、系统实现",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 6
+    },
+    {
+      "id": "op26",
+      "author": null,
+      "text": "部分代码片段存在语法错误：统计信息模块代码Public R value，Java 中Public应小写public，代码有语法错误，论文粘贴代码需要核对。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 16
+    },
+    {
+      "id": "op27",
+      "author": null,
+      "text": "部分界面说明文字重复，部分图片说明缺失，如 “图 5.21 饲料入库数量界面图” 无截图；部分截图文字描述和图片对应关系需要理顺。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 21
+    },
+    {
+      "id": "op28",
+      "author": null,
+      "text": "修改建议：修正代码片段语法错误；补齐缺失图片或删除对应图片说明；精简重复描述。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 8
+    },
+    {
+      "id": "op29",
+      "author": null,
+      "text": "大量篇幅描述按钮点击操作，过多复述界面操作，论文应当减少 “点击某某按钮” 这类操作式描述，侧重讲实现思路、业务逻辑。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "内容侧重",
+      "category_id": "content_focus",
+      "category_score": 21
+    },
+    {
+      "id": "op30",
+      "author": null,
+      "text": "七、系统测试",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 6
+    },
+    {
+      "id": "op31",
+      "author": null,
+      "text": "测试只采用黑盒功能测试，没有性能测试、兼容性测试；测试结论过于笼统，没有提出系统发现的缺陷，全部用 “预期结果与实际结果一致”，看不出测试中发现的问题。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 8
+    },
+    {
+      "id": "op32",
+      "author": null,
+      "text": "修改建议：增加 12 条测试发现的小 bug 及修复情况，体现真实测试过程；可补充简单的性能测试说明。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 4
+    },
+    {
+      "id": "op33",
+      "author": null,
+      "text": "部分测试用例描述不严谨，如奶牛品种管理测试用例 4 操作步骤描述空白。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 4
+    },
+    {
+      "id": "op34",
+      "author": null,
+      "text": "八、结语（总结）",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 8
+    },
+    {
+      "id": "op35",
+      "author": null,
+      "text": "结语内容比较单薄，自我反思部分简单提到界面不够美观，应当结合业务说明系统还存在哪些业务层面不足，例如缺少奶牛产奶记录、预警功能等；完善未来改进方向。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "内容单薄",
+      "category_id": "content_thin",
+      "category_score": 2
+    },
+    {
+      "id": "op36",
+      "author": null,
+      "text": "全文多处存在错别字、多余空格（如 “部​ 分功能​ ” 乱码空格），全文通读校对。",
+      "origin": "docx-body",
+      "source_file": "刘杨主要存在问题及修改意见10.17.docx",
+      "section": null,
+      "category": "文字校对",
+      "category_id": "proofreading",
+      "category_score": 15
+    }
+  ],
+  "origin_counts": {
+    "docx-body": 36
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "第二轮：按10.17意见8部分20条修改；新增国外研究现状+3条外文文献（原13-20顺延16-23）；新增图4.11系统整体E-R图；重写B/S、可行性、非功能需求、系统实现（30余段）、测试（缺陷/性能/兼容）、结语；修正代码语法与测试用例；图5.21经核验实际存在并理顺图文；图4.1图内旧名重绘；静态纯文本目录页码按57页终稿回写"
+}

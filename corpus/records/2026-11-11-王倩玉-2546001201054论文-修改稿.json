@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-11-王倩玉-2546001201054论文-修改稿",
+  "date": "2026-11-11",
+  "student": "王倩玉",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "开放大学本科",
+  "ptype": "问题对策型",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "2546001201054论文_修改稿.docx",
+    "bytes": 339224,
+    "sha256": "b7cc148d81e2b120fdfe3225f147f16bbcd7a78c3eb7be6c196fdfa590bb90bf"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "二轮意见：摘要450→327字；第二章增5段海南本地关联(导语+4节末)；第五章标题补人字；证明/验证类强实证词按定性研究口径弱化20处；顺带修页脚wps文本框两位数页码只显示一位"
+}

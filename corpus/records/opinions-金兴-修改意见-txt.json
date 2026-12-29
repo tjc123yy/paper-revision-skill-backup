@@ -1,0 +1,32 @@
+{
+  "id": "opinions-金兴-修改意见-txt",
+  "date": null,
+  "student": "金兴",
+  "major": "行政管理",
+  "major_source": "map:student",
+  "level": null,
+  "ptype": null,
+  "source": "opinion-intake",
+  "docx": null,
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "存在主要问题：案例仅集中在对策章节，案例与问题分析结合不够紧密；理论未能充分贯穿全文；部分内容存在表述重复；参考文献有年份不合理问题；缺少研究不足与展望；部分段落冗长，实证性偏弱。参考文献必须真实，知网可查",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 6
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "pending": [],
+  "opinion_dir": "金兴\\修改意见.txt",
+  "verification": null,
+  "notes": "来自意见目标 金兴\\修改意见.txt"
+}

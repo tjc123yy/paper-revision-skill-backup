@@ -54,16 +54,27 @@ def main():
 
     _, root, _ = D.open_docx(args.docx)
 
+    # 图片计数必须同时覆盖两种载体（2026-10-08 宋秋燕任务）：
+    #   w:drawing（DrawingML，常见于新版 Word/WPS 导出）
+    #   w:pict + v:imagedata（VML，旧式导出/部分 WPS 模板大量使用）
+    # 只数 w:drawing 会把"整篇都是 VML 图片"的论文误判成"图片 0 / 图题注 28"。
+    VML = '{urn:schemas-microsoft-com:vml}'
+
+    def count_images(el):
+        n = len(el.findall('.//' + D.qn('drawing')))
+        n += len(el.findall('.//' + VML + 'imagedata'))
+        return n
+
     fig_caps, tbl_caps = [], []
     fig_refs, tbl_refs = collections.Counter(), collections.Counter()
     drawings = 0
     for el in body_children(root):
         if el.tag == D.qn('tbl'):
-            drawings += len(el.findall('.//' + D.qn('drawing')))
+            drawings += count_images(el)
             continue
         if el.tag != D.qn('p'):
             continue
-        drawings += len(el.findall('.//' + D.qn('drawing')))
+        drawings += count_images(el)
         txt = D.get_text(el).strip()
         if not txt:
             continue

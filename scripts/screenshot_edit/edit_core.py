@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""学生H论文系统截图精修主程序。产出 media_new/。"""
+"""刘杨论文系统截图精修主程序。产出 media_new/。"""
 import os
 import sys
 import json
@@ -19,8 +19,8 @@ OUT = os.path.join(HERE, 'media_new')
 os.makedirs(OUT, exist_ok=True)
 OCR = json.load(open(os.path.join(HERE, 'ocr.json'), encoding='utf-8'))
 
-NEW_ACCOUNT = '2365000000000'
-NEW_NAME = '学生H'
+NEW_ACCOUNT = '2365001253461'
+NEW_NAME = '刘杨'
 NEW_ADDR = '巴音郭楞蒙古自治州'
 BRAND = '青丰禾润奶牛场智能养殖管理系统'
 NAVY = (70, 98, 161)

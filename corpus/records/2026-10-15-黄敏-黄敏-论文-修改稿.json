@@ -1,0 +1,86 @@
+{
+  "id": "2026-10-15-黄敏-黄敏-论文-修改稿",
+  "date": "2026-10-15",
+  "student": "黄敏",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "黄敏-论文-修改稿.docx",
+    "bytes": 5923711,
+    "sha256": "b6effce1982df76647ff1457b11582161dd5adea07d7d422f7e8c357045383c8"
+  },
+  "comment_count": 5,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "黄敏论文修改意见（2026-10-15）",
+      "origin": "txt",
+      "source_file": "修改意见-20261015.txt",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "论文整体框架完整，但需修正以下问题：",
+      "origin": "txt",
+      "source_file": "修改意见-20261015.txt",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "一、技术名称前后矛盾。 结论中写\"采用Spring Boot框架配合SQL Server数据库管理系统\"，但全文实际采用MySQL 8.0，须统一改为MySQL。",
+      "origin": "txt",
+      "source_file": "修改意见-20261015.txt",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 37
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "二、所有的表名和表应排版在同一页面上；所有图名和图也应在同一页面上，尽量不要分页。",
+      "origin": "txt",
+      "source_file": "修改意见-20261015.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 36
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "三、测试方法自相矛盾。 第6章写\"本文主要采用的正是白盒测试\"，但表6-1、6-2又注明\"采用黑盒测试\"，前后不一致，须统一为黑盒测试。",
+      "origin": "txt",
+      "source_file": "修改意见-20261015.txt",
+      "section": null,
+      "category": "逻辑一致",
+      "category_id": "logic_consistency",
+      "category_score": 5
+    }
+  ],
+  "origin_counts": {
+    "txt": 5
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按三条技术性意见修改：①技术名称统一为MySQL（结论+4.3节，共2处，并把'相连劫'错字改为'相连接'）；②图表题注同页——13个表题注+31个图段落加keepNext，13张表72行加cantSplit；③第6章测试方法整段由白盒改写为黑盒。首次踩中 docxlib.qn() 不接受 w: 前缀的坑；并实测 LibreOffice 渲染与 Word 分页差异达12页，据此决定不回写目录页码、改用 updateFields。"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-17-林庆-2533001206823-林庆-地方政府推进全民健身公共服务的路径研究-案例修改稿",
+  "date": "2026-11-17",
+  "student": "林庆",
+  "major": "行政管理",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "2533001206823_林庆_地方政府推进全民健身公共服务的路径研究_案例修改稿.docx",
+    "bytes": 366222,
+    "sha256": "5d76e2ced764f638106d89fe82a22d2f1fff88aab8227a6cf33f44690ef958e2"
+  },
+  "comment_count": 2,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "学生：林庆（2533001206823） 环节：初稿 指导结果：指导通过 指导时间：2026-11-16 09:26:33",
+      "origin": "txt",
+      "source_file": "指导意见_初稿_2026-11-17.txt",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "本文以地方政府为研究对象，采用文献研究法和案例分析法，按照现状、问题、成因、对策的思路展开分析。 建议：案例研究，比如以苍南县为例，呈现真实案例，更有说服力；查重；摘要需要再梳理斟酌。",
+      "origin": "txt",
+      "source_file": "指导意见_初稿_2026-11-17.txt",
+      "section": null,
+      "category": "案例支撑",
+      "category_id": "case_support",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 2
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "初稿指导：加入苍南县真实案例研究、重新梳理摘要。新增二（三）分析框架、三（一）苍南县概况与案例选取；摘要压缩至同页并更新关键词；正文全面嵌入苍南数据与人大执法检查问题；标题改副标题；新增[13]-[16]真实来源；目录由Word更新。"
+}

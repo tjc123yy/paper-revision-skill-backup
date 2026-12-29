@@ -60,7 +60,7 @@ def major_from_cover(text):
 
     1) 同行：`专业：计算机科学与技术`
     2) 表格分段落：一行只有 `专业`，值在下一行——国家开放大学模板就是这种，
-       只有 1) 的正则会静默漏掉（学生F的论文就是这样被漏成 unknown 的）。
+       只有 1) 的正则会静默漏掉（黄敏的论文就是这样被漏成 unknown 的）。
     3) 复合标签：`专业、层次：计算机科学与技术、本科`——按分隔符取第一段。
     """
     lines = _cover_lines(text)[:MAJOR_SCAN_LINES]
@@ -327,8 +327,8 @@ def safe_slug(text, fallback='rec'):
 def sibling_paper_major(target, student=None, platform_majors=None):
     """意见文件/目录本身推断不出专业时，用同目录（或上一层学生目录）的论文 docx 推断。
 
-    典型场景：`学生F\\修改意见.txt` 里没有专业字段，但同目录的
-    `学生F-论文_xxx.docx` 封面写着「专业：计算机科学与技术」。
+    典型场景：`黄敏\\修改意见.txt` 里没有专业字段，但同目录的
+    `黄敏-论文_xxx.docx` 封面写着「专业：计算机科学与技术」。
     """
     base = target if os.path.isdir(target) else os.path.dirname(target)
     for d in (base, os.path.dirname(base)):
@@ -682,7 +682,7 @@ def docx_opinion_verdict(path):
 
 
 def find_opinion_files(root, skip_dirs=()):
-    """找散落在学生文件夹里的意见类文本文件（如 学生D\\修改意见.txt）。
+    """找散落在学生文件夹里的意见类文本文件（如 许峻华\\修改意见.txt）。
 
     注意：文件名含"审阅"的**论文** docx（如"审阅XXX初稿.docx"）也会命中关键词，
     因此 docx 必须再经过 docx_opinion_verdict 判定，不能只看文件名。

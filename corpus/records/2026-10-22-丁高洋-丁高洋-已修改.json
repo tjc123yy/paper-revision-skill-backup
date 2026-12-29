@@ -1,0 +1,97 @@
+{
+  "id": "2026-10-22-丁高洋-丁高洋-已修改",
+  "date": "2026-10-22",
+  "student": "丁高洋",
+  "major": "城市管理",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": "学位论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "丁高洋-已修改.docx",
+    "bytes": 380357,
+    "sha256": "5bb7a04b69fbbc92f84b3f91006a777289ae156b057acf49be83568b6645d81a"
+  },
+  "comment_count": 6,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "第4页第4个比较分析法，如果运用就要有专门的章节将苏州、上海、杭州进行分析，但是文中没有出现；另外比较分析法不是一个比较规范的研究方法，建议删掉。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "研究方法",
+      "category_id": "method",
+      "category_score": 4
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "文中提到政策文本分析法，和第3章是相对应的。目前政策文本分析比较薄弱，如果想要完善的话，可以在“苏州智慧城市顶层政策布局”这一部分去系统梳理一下。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "第8页“一体化数字管理平台搭建”有提到覆盖市区街道三级联动，可以找相关政府网站或者在调研过程中的图表放在这里，印证观点。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 2
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "论文数据支撑薄弱。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "文章注释统一使用页下注。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "封面准考证号是054524432494。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "封面信息",
+      "category_id": "cover_info",
+      "category_score": 7
+    }
+  ],
+  "origin_counts": {
+    "txt": 6
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "上标REF域转页下注(25处)、政策文本分析补强、补2图2表、数据支撑、封面准考证号"
+}

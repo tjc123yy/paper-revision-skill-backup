@@ -1,0 +1,97 @@
+{
+  "id": "2026-10-30-鲁振宇-鲁振宇-论文-修改稿",
+  "date": "2026-10-30",
+  "student": "鲁振宇",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "学位论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "鲁振宇-论文_修改稿.docx",
+    "bytes": 10572027,
+    "sha256": "df7beccb8fdde3e2bb8d57a2a8d0d25c3ab98003f38a5d5f7a86dc03bee4660d"
+  },
+  "comment_count": 6,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "参考文献的要求是在正文中用了参考文献的部分需要在右上角标注，比如第五篇参考文献，在正文中某个位置参考了就需要在正文中的那个位置标注。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "摘要和绪论部分：摘要增加一下系统存在的局限性，不要只写优点。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "相关技术和系统分析部分：补充后端框架如SpringBoot这些相关内容。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 10
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "系统设计部分：数据库，数据表等没有体现突出新能源的特色内容，比如电池现状，充电状态等，补充新能源特色字段。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 3
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "系统实现部分：展示的代码片段零散，补充核心业务完整的代码针对代码做注释。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 4
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "系统测试部分：缺少性能测试和安全性测试，需要补充。",
+      "origin": "txt",
+      "source_file": "导师意见.txt",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 4
+    }
+  ],
+  "origin_counts": {
+    "txt": 6
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": ""
+}

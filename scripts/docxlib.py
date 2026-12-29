@@ -113,6 +113,71 @@ def read_styles(z):
     return out
 
 
+def read_style_attrs(z):
+    """读取 styles.xml，返回 {styleId: {sz, eastAsia, ascii, line, lineRule,
+    before, after, firstLine, firstLineChars, jc, bold}}，已按 basedOn 链继承。
+
+    Word 的真实排版 = 段落直接格式 > run 直接格式 > 样式链。验收脚本只读前两层时，
+    会把"字体字号写在样式里"的标题误判成缺陷（2026-11-03 李小康任务实测）。
+    """
+    if STYLES not in z.namelist():
+        return {}
+    root = etree.fromstring(z.read(STYLES))
+    raw = {}
+    for st in root.findall(qn('style')):
+        sid = st.get(qn('styleId'))
+        info = {}
+        based = st.find(qn('basedOn'))
+        info['_based'] = based.get(qn('val')) if based is not None else None
+        pPr = st.find(qn('pPr'))
+        if pPr is not None:
+            sp = pPr.find(qn('spacing'))
+            if sp is not None:
+                for a in ('before', 'after', 'line', 'lineRule'):
+                    v = sp.get(qn(a))
+                    if v is not None:
+                        info[a] = v
+            ind = pPr.find(qn('ind'))
+            if ind is not None:
+                for a in ('firstLine', 'firstLineChars'):
+                    v = ind.get(qn(a))
+                    if v is not None:
+                        info[a] = v
+            jc = pPr.find(qn('jc'))
+            if jc is not None:
+                info['jc'] = jc.get(qn('val'))
+        rPr = st.find(qn('rPr'))
+        if rPr is not None:
+            rf = rPr.find(qn('rFonts'))
+            if rf is not None:
+                for a in ('eastAsia', 'ascii'):
+                    v = rf.get(qn(a))
+                    if v:
+                        info[a] = v
+            sz = rPr.find(qn('sz'))
+            if sz is not None:
+                info['sz'] = sz.get(qn('val'))
+            b = rPr.find(qn('b'))
+            if b is not None:
+                info['bold'] = b.get(qn('val')) not in ('0', 'false', 'none')
+        raw[sid] = info
+    out = {}
+
+    def resolve(sid, seen=()):
+        if sid in out or sid not in raw or sid in seen:
+            return out.get(sid, {})
+        info = dict(raw[sid])
+        base = info.pop('_based', None)
+        merged = dict(resolve(base, seen + (sid,))) if base else {}
+        merged.update({k: v for k, v in info.items() if k != '_based'})
+        out[sid] = merged
+        return merged
+
+    for sid in raw:
+        resolve(sid)
+    return out
+
+
 def list_comments(z):
     """返回批注列表 [{id, author, date, text}]（无 comments.xml 则为空）。"""
     if COMMENTS not in z.namelist():
@@ -863,11 +928,68 @@ def get_or_add(parent, tag, order=None):
 
 
 def ensure_pPr(p):
-    return get_or_add(p, 'pPr')
+    el = p.find(qn('pPr'))
+    if el is None:
+        el = etree.Element(qn('pPr'))
+        p.insert(0, el)      # pPr 必须是 w:p 的第一个子元素，append 会让 Word 判文档损坏
+    return el
 
 
 def ensure_rPr(r):
     return get_or_add(r, 'rPr', _RPR_ORDER)
+
+
+_PPR_ORDER = ('pStyle', 'keepNext', 'keepLines', 'pageBreakBefore', 'framePr',
+              'widowControl', 'numPr', 'suppressLineNumbers', 'pBdr', 'shd', 'tabs',
+              'suppressAutoHyphens', 'kinsoku', 'wordWrap', 'overflowPunct',
+              'topLinePunct', 'autoSpaceDE', 'autoSpaceDN', 'bidi', 'adjustRightInd',
+              'snapToGrid', 'spacing', 'ind', 'contextualSpacing', 'mirrorIndents',
+              'suppressOverlap', 'jc', 'textDirection', 'textAlignment',
+              'textboxTightWrap', 'outlineLvl', 'divId', 'cnfStyle', 'rPr', 'sectPr',
+              'pPrChange')
+
+
+def set_keep_next(p):
+    """给段落加 <w:keepNext>（与下一段同页）。
+
+    章/节标题、图段、表题注都要用：标题掉到上一页页尾就成了孤行。
+    已存在但被显式关掉（val=0/false）时清掉 val 恢复开启。
+    """
+    pPr = ensure_pPr(p)
+    kn = pPr.find(qn('keepNext'))
+    if kn is None:
+        kn = get_or_add(pPr, 'keepNext', _PPR_ORDER)
+    if kn.get(qn('val')) in ('0', 'false'):
+        del kn.attrib[qn('val')]
+    return kn
+
+
+def copy_numbering_suppression(p, ref_p):
+    """把参照段 ref_p 的段落级 numPr 深拷贝给 p（返回 False 表示参照段没有）。
+
+    手写"一、/（一）/1．"编号的文档，靠段落级 `<w:numPr><w:numId w:val="0"/>`
+    抑制标题样式自带的多级编号。**只改 pStyle 不补这条抑制，Word 会渲染成
+    "一、三、结果"**（2026-10-26 胡亚玲任务实测）。
+    """
+    ref_pPr = ref_p.find(qn('pPr'))
+    ref_num = ref_pPr.find(qn('numPr')) if ref_pPr is not None else None
+    if ref_num is None:
+        return False
+    pPr = ensure_pPr(p)
+    if pPr.find(qn('numPr')) is not None:
+        return True                       # 已有抑制，不覆盖
+    pPr.insert(_ppr_insert_index(pPr, 'numPr'), copy.deepcopy(ref_num))
+    return True
+
+
+def _ppr_insert_index(pPr, name):
+    """按 _PPR_ORDER 求 name 在 pPr 中的插入下标（不落进已有更靠后的子元素之后）。"""
+    want = _PPR_ORDER.index(name)
+    for i, child in enumerate(list(pPr)):
+        local = etree.QName(child).localname
+        if local in _PPR_ORDER and _PPR_ORDER.index(local) > want:
+            return i
+    return len(list(pPr))
 
 
 def count_in_doc_children(root, tag):
@@ -1011,72 +1133,3 @@ def iter_body_tables(root):
         elif child.tag == qn('tbl'):
             yield child, recent
             recent = None
-
-
-# --------------------------------------------------------------------------
-# 重建补充（2026-12-27）：10-26 副本没有、12 月版用到的 API
-# --------------------------------------------------------------------------
-
-_PPR_ORDER = (
-    'pStyle', 'keepNext', 'keepLines', 'pageBreakBefore', 'framePr',
-    'widowControl', 'numPr', 'suppressLineNumbers', 'pBdr', 'shd', 'tabs',
-    'suppressAutoHyphens', 'kinsoku', 'wordWrap', 'overflowPunct',
-    'topLinePunct', 'autoSpaceDE', 'autoSpaceDN', 'bidi', 'adjustRightInd',
-    'snapToGrid', 'spacing', 'ind', 'contextualSpacing', 'mirrorIndents',
-    'suppressOverlap', 'jc', 'textDirection', 'textAlignment',
-    'textboxTightWrap', 'outlineLvl', 'divId', 'cnfStyle', 'rPr', 'sectPr',
-    'pPrChange',
-)
-
-
-def get_keep_next(p):
-    """段落是否开启 keepNext（与下段同页）。"""
-    pPr = p.find(qn('pPr'))
-    if pPr is None:
-        return False
-    kn = pPr.find(qn('keepNext'))
-    if kn is None:
-        return False
-    return kn.get(qn('val')) not in ('0', 'false', 'off')
-
-
-def set_keep_next(p, on=True):
-    """设置/清除段落 keepNext（与下段同页）。表题、小节标题防孤立用。
-
-    keepNext 在 pPr 子元素里有固定顺序（紧跟 pStyle），不能直接 append，
-    否则顺序非法；一律经 _place 按 _PPR_ORDER 插入。
-    """
-    pPr = ensure_pPr(p)
-    kn = pPr.find(qn('keepNext'))
-    if on:
-        if kn is None:
-            kn = etree.Element(qn('keepNext'))
-            _place(pPr, kn, _PPR_ORDER)
-        kn.attrib.pop(qn('val'), None)
-    elif kn is not None:
-        pPr.remove(kn)
-    return p
-
-
-def get_keep_lines(p):
-    pPr = p.find(qn('pPr'))
-    if pPr is None:
-        return False
-    kl = pPr.find(qn('keepLines'))
-    if kl is None:
-        return False
-    return kl.get(qn('val')) not in ('0', 'false', 'off')
-
-
-def set_keep_lines(p, on=True):
-    """段内不跨页（keepLines）。长表题、长断言用。"""
-    pPr = ensure_pPr(p)
-    kl = pPr.find(qn('keepLines'))
-    if on:
-        if kl is None:
-            kl = etree.Element(qn('keepLines'))
-            _place(pPr, kl, _PPR_ORDER)
-        kl.attrib.pop(qn('val'), None)
-    elif kl is not None:
-        pPr.remove(kl)
-    return p

@@ -212,7 +212,9 @@ def main():
         rep.fail('参考文献条数', '期望 %d 实际 %d' % (expect_refs, len(ref_items)))
 
     # --- 6. 上标引用 ---
-    sup_nums, sup_empty = D.superscript_numbers(root)
+    # 空上标只数"带 <w:t> 且文本为空"的 run；REF/PAGEREF 域的 begin/instrText/
+    # separate/end run 也带 superscript rPr 但没有 <w:t>，属域结构（见 docxlib.superscript_detail）
+    sup_nums, sup_empty, sup_field_runs = D.superscript_detail(root)
     uniq = sorted(set(sup_nums))
     sup_cfg = cfg.get('superscripts') or {}
     expect_sup = args.sup_count if args.sup_count is not None else sup_cfg.get('expectCount')
@@ -229,7 +231,7 @@ def main():
     if sup_empty > max_empty:
         rep.fail('无空文本上标', '空文本上标 %d 个' % sup_empty)
     else:
-        rep.ok('无空文本上标')
+        rep.ok('无空文本上标（另有 %d 个域结构上标 run，正常）' % sup_field_runs)
 
     if expect_cov is None:
         rep.skip('上标编号覆盖', 'config 未指定，实际编号种类 %d' % len(uniq))
@@ -322,6 +324,23 @@ def main():
     fmt_cfg = cfg.get('formatChecks') or {}
     para_specs = fmt_cfg.get('paragraphs') or []
 
+    style_attrs = D.read_style_attrs(z)
+    # 没有 pStyle 的段落继承默认（Normal）样式，兜底时要用它，否则 eastAsia 会读成 None
+    default_style = None
+    if 'word/styles.xml' in z.namelist():
+        _sroot = D.etree.fromstring(z.read('word/styles.xml'))
+        for _st in _sroot.findall(D.qn('style')):
+            _nm = _st.find(D.qn('name'))
+            if _st.get(D.qn('type')) == 'paragraph' and _st.get(D.qn('default')) == '1':
+                default_style = _st.get(D.qn('styleId'))
+            if _nm is not None and _nm.get(D.qn('val')) == 'Normal':
+                default_style = _st.get(D.qn('styleId'))
+        if default_style is None:
+            for _st in _sroot.findall(D.qn('style')):
+                if _st.get(D.qn('type')) == 'paragraph':
+                    default_style = _st.get(D.qn('styleId'))
+                    break
+
     def para_attrs(p):
         pPr = p.find(D.qn('pPr'))
         out = {}
@@ -358,6 +377,13 @@ def main():
             if sz is not None:
                 out['sz'] = sz.get(D.qn('val'))
             break
+        # 兜底：run 级没写的属性按样式链补齐（标题的字体字号通常写在样式里）
+        sid = D.para_style(p) or default_style
+        chain = style_attrs.get(sid) or {}
+        for k, v in chain.items():
+            if k not in out and k in ('sz', 'eastAsia', 'ascii', 'line', 'lineRule',
+                                      'before', 'after', 'firstLine', 'firstLineChars', 'jc'):
+                out[k] = v
         return out
 
     if not para_specs:
@@ -460,6 +486,12 @@ def main():
                     f = rf.get(D.qn('eastAsia'))
                     if f:
                         found.add(f)
+            if not found:
+                # run 级没写中文字体时按样式链兜底（Word 另存常把 宋体 收回 Normal 样式）
+                sid = D.para_style(target) or default_style
+                f = (style_attrs.get(sid) or {}).get('eastAsia')
+                if f:
+                    found.add(f)
             if want is None:
                 rep.skip('字体: ' + needle, 'config 未给期望值')
             elif want in found:

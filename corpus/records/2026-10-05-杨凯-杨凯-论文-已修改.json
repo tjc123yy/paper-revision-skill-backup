@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-05-杨凯-杨凯-论文-已修改",
+  "date": "2026-10-05",
+  "student": "杨凯",
+  "major": "机械设计制造及其自动化",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": "毕业设计",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "杨凯-论文_已修改.docx",
+    "bytes": 2429514,
+    "sha256": "eeb3f1d6d7ac0b13fd846065fc8308829637bab0894a0a0bbc23a33ce1fdaee8"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "修改意见：结合实践，用自己的观点论证，多引入实操和案例",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "案例支撑",
+      "category_id": "case_support",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "无docx批注，意见来自用户口头；按'结合实践+个人观点+实操案例'逐段就地改写，不动结构；第一版净增7715字，按用户要求压缩至3003字（28处追加）"
+}

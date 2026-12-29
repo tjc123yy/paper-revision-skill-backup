@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\Tang\\Desktop\\论文修改\\paper-revision",
+  "synced_at": "2026-12-05 18:39:10",
+  "source_skill_mtime": "2026-12-04 17:42:38",
+  "source_skill_sha256": "8bbb7ebe3af8c757",
+  "source_skill_lines": 2556,
+  "changed_this_run": 1,
+  "stale_files_in_copy": [],
+  "manual_files": [
+    "01-quick-start",
+    "02-workflow",
+    "03-task-json",
+    "04-interpreter",
+    "05-docx-conventions",
+    "06-corpus-evolution",
+    "07-pitfalls",
+    "08-checklist",
+    "09-script-order",
+    "10-maintenance",
+    "11-resource-index",
+    "12-topics"
+  ],
+  "pitfall_entries": 115
+}

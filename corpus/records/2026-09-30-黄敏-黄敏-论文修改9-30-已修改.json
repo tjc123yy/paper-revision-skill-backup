@@ -1,0 +1,86 @@
+{
+  "id": "2026-09-30-黄敏-黄敏-论文修改9-30-已修改",
+  "date": "2026-09-30",
+  "student": "黄敏",
+  "major": "计算机科学与技术",
+  "major_source": "cover",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "黄敏-论文修改9.30_已修改.docx",
+    "bytes": 6405832,
+    "sha256": "f2e5773e0328d94a09f87553eec56651a9a71157e19b1b1da3f327489297d445"
+  },
+  "comment_count": 5,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "整体评价： 论文结构完整、截图丰富、测试用例较前稿有所扩充，整体框架基本成型。但仍有以下问题需修改：",
+      "origin": "txt",
+      "source_file": "修改意见9.30.txt",
+      "section": null,
+      "category": "总体评价",
+      "category_id": "general_summary",
+      "category_score": 12
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "一、文档格式问题依然存在。目录中“（一）JSP简介”已改为“（一）SpringBoot简介”，但正文中技术章节内容与目录需逐项核对，确保一致。文中有的图表无编号，如表6-5、表6-6等。",
+      "origin": "txt",
+      "source_file": "修改意见9.30.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 10
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "二、绪论“系统概述”技术描述与后文矛盾。 绪论中写道“后端服务：采用JavaWeb开发技术实现”，但第2章及结论均明确使用SpringBoot框架。JavaWeb是泛指技术集合，而SpringBoot是具体框架，建议统一为“采用SpringBoot框架实现”，与后文技术介绍和结论表述保持一致。",
+      "origin": "txt",
+      "source_file": "修改意见9.30.txt",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 49
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "三、结论中提到“采用了模板引擎”但正文无对应内容。 结论中写道“把前端和后端进行了分离，并采用了模板引擎和数据持久化技术”，但正文中未提及任何模板引擎（如Thymeleaf、FreeMarker）的具体使用，建议删除该表述或补充对应实现内容。",
+      "origin": "txt",
+      "source_file": "修改意见9.30.txt",
+      "section": null,
+      "category": "结论与正文相符",
+      "category_id": "conclusion_support",
+      "category_score": 28
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "四、参考文献格式需完善。 第[5][7]条为教材，缺少出版地和页码；第[9]条后出现残缺条目，格式不统一。请逐条按GB/T 7714规范核对。",
+      "origin": "txt",
+      "source_file": "修改意见9.30.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 25
+    }
+  ],
+  "origin_counts": {
+    "txt": 5
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按修改意见9.30四条：图表补编号(表6-1/6-5/6-6、图5-10重号)、系统概述JavaWeb改SpringBoot、结论删模板引擎、参考文献GB/T7714规范化并补上标引用"
+}

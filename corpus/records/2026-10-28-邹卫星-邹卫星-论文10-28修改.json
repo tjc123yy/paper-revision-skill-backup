@@ -1,0 +1,163 @@
+{
+  "id": "2026-10-28-邹卫星-邹卫星-论文10-28修改",
+  "date": "2026-10-28",
+  "student": "邹卫星",
+  "major": "机械设计制造及其自动化",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "技术分析型",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "邹卫星-论文10.28修改.docx",
+    "bytes": 45039,
+    "sha256": "053830ca94db9a49141866628a2a4ad0281608fda664bd110cc4e93c5193f052"
+  },
+  "comment_count": 12,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "# 邹卫星 论文修改意见（来源：导师通话录音，非文档批注）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "- 意见来源：`F:\\微信聊天记录\\...\\周二 11点07分论文.mp3`（4 分 32 秒），导师 赵小燕 - 转写方式：本机 faster-whisper medium(int8) 离线转写，全文与时间戳见   `邹卫星-论文修改/邹卫星-导师录音转写.txt` - 转写误差说明：语音识别把\"浅谈\"识别成\"谴谈\"、\"课题题目\"识别成\"诺课题目\"、   \"填录了\"识别成\"天晚录\"、\"一页五毛\"识别成\"一夜五毛\"，已按上下文校正，不影响意见判定。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "## 意见 1（改题目，必改）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "措辞修改",
+      "category_id": "wording_change",
+      "category_score": 2
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "原话：\"你这个课题题目，你别叫什么什么研究，你给它改成浅谈什么什么，把课题题目缩小了…… 前面写个浅谈数控机床等等等等，后边把研究两个字去掉。\" 理由（同段原话）：\"这个'××研究'这个题目也用的太多，人用的太多了\"\"题目选的非常大， 但是内容里头又不是说很大的很详细的\"。 落实：《数控机床常见故障分析与预防性维护策略研究》→《浅谈数控机床常见故障分析与预防性维护策略》。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "措辞修改",
+      "category_id": "wording_change",
+      "category_score": 4
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "## 意见 2（封面内容补完整，部分待数据）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "原话：\"这个封面内容要先完整了，比如说你的入学时间。\" 落实：分部、学习中心、入学时间、学号四项需学生提供真实学籍信息后填入； 本次未编造，保持空白并在说明中列为待补。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "封面信息",
+      "category_id": "cover_info",
+      "category_score": 4
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "## 意见 3（论文完成时间）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "原话：\"论文完成时间写成 2026 年 12 月，往后写一点，就是咱们成稿的那时间\"\"不用写日期， 就写 2026 年 12 月就行了\"。 落实：封面\"论文完成日期：2026年 年 10 月\"→\"论文完成日期：2026 年 12 月\" （同时修掉原稿重复的\"年\"字）。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "内容删减",
+      "category_id": "content_removal",
+      "category_score": 2
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "## 意见 4（排版维持现状）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "原话：\"其他的那个排版啥的，你那排的也行，就那样吧。\" 落实：目录域、分节页码、上标角标、参考文献、字体字号一律不动。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "## 附带事项（与论文正文无关，属学生待办）",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op12",
+      "author": null,
+      "text": "1. 论文评审表填录后发导师；时间节点在导师发来的《论文评审表提交模板》文件里。 2. 实习笔记、实习报告：不用看实习大纲，按导师发来的拍照样稿选题照写。 3. 时间线：学生 10 月底改完 → 成稿上交 11 月 30 日 → 学院 11 月中旬上交；    改完随时发导师看成稿，没问题后打页。 4. 打印：校门口打字社（导师已推微信），约 0.5 元/页，打完直接交导师。",
+      "origin": "txt",
+      "source_file": "01-录音意见.md",
+      "section": null,
+      "category": "大纲框架",
+      "category_id": "outline_framework",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 12
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "意见来源为导师通话录音（非批注）：本机 faster-whisper medium(int8) 离线转写→提炼4条意见；落实：题目去'研究'加'浅谈'、论文完成日期改2026年12月（并修'2026年年10月'重复年字）；排版经导师认可一律不动；封面分部/学习中心/入学时间/学号经全盘3872文件检索确认本地无数据，未编造。"
+}

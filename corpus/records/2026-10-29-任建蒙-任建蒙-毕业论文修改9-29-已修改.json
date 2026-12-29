@@ -1,0 +1,64 @@
+{
+  "id": "2026-10-29-任建蒙-任建蒙-毕业论文修改9-29-已修改",
+  "date": "2026-10-29",
+  "student": "任建蒙",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "任建蒙-毕业论文修改9.29_已修改.docx",
+    "bytes": 2993191,
+    "sha256": "a547808f7f81242a8420b04bdf914b317e8c14d8aa5ef34b61a1b34d883d2c81"
+  },
+  "comment_count": 3,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "数据库表里面加上借阅记录表，借阅时间要有限制，时间可以定为1个月，借阅到期前3-5天提醒，到期后超一天怎么的惩罚措施；",
+      "origin": "txt",
+      "source_file": "opinions.txt",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 13
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "另外每人最多可以借几本书也要体现；",
+      "origin": "txt",
+      "source_file": "opinions.txt",
+      "section": null,
+      "category": "需求分析",
+      "category_id": "requirements",
+      "category_score": 8
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "“七、总结”改为“七、总结与展望”，因为现在手机使用普遍化，可以加入后期从微信小程序方面去考虑开发。",
+      "origin": "txt",
+      "source_file": "opinions.txt",
+      "section": null,
+      "category": "结论与展望",
+      "category_id": "conclusion",
+      "category_score": 4
+    }
+  ],
+  "origin_counts": {
+    "txt": 3
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "数据库表新增借阅记录表（借期30天/到期前3-5天提醒/逾期0.1元每天）+读者表max_borrow上限5本+需求同步；七、总结改总结与展望并补微信小程序展望；顺手固化4个书签缺失的REF域、修正表4-1题注/表体分页、更新目录至43页"
+}

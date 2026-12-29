@@ -1,0 +1,108 @@
+{
+  "id": "2026-10-18-吴浩-吴浩-论文-已修改",
+  "date": "2026-10-18",
+  "student": "吴浩",
+  "major": "城市管理",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "吴浩-论文-已修改.docx",
+    "bytes": 424364,
+    "sha256": "8498b06e76e6dbc400cd783f27f676809df4f8bec3f3da5e983e7ee074161362"
+  },
+  "comment_count": 7,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "论文中可以不要小程序的截图照片，需要饼状图或柱状图这种反映数据的图",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "论文整体文章段落性太明显，段落都是一样的基本很像ai写作",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "段落模板化",
+      "category_id": "ai_template",
+      "category_score": 22
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "题目太大了可以选某个社区或小区具体来写",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "选题聚焦",
+      "category_id": "scope_focus",
+      "category_score": 13
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "数据研究和实证研究不突出",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "以主抓一个app小程序来写",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "聚焦单一载体",
+      "category_id": "single_carrier",
+      "category_score": 19
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "保证论文规范性 参考文献有问题 然后app照片可以不用 多用数据研究和实证研究 文章数据来源参考文献问题然后段落方面可以整合一下 用数据去佐证自己论点 没什么太大的问题 就是这些要改一下 就是多一些数据调查和实证研究 然后就是论文要有规范性 还有就是参考文献很重要",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "然后这个准考证号写054524432545",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "封面信息",
+      "category_id": "cover_info",
+      "category_score": 7
+    }
+  ],
+  "origin_counts": {
+    "txt": 7
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "题目收缩到社区+单一App；新增实证章与4图5表；参考文献重建32条；目录页码按Word核对；二轮压缩至19830字（≤20000）"
+}

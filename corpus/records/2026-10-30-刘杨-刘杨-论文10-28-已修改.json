@@ -1,0 +1,427 @@
+{
+  "id": "2026-10-30-刘杨-刘杨-论文10-28-已修改",
+  "date": "2026-10-30",
+  "student": "刘杨",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "刘杨-论文10.28_已修改.docx",
+    "bytes": 3660838,
+    "sha256": "2c39edc524e8a2148c020923f8be894b394d0320232bfa41cf05ca66a1f26efa"
+  },
+  "comment_count": 36,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "主要问题与修改意见",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "（一）摘要、绪论部分",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "摘要：可进一步精简，明确说明论文主要工作、系统解决的核心问题、测试效果；关键词格式检查，标点统一。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 5
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "国内外研究现状：部分文献综述只做罗列，缺少归纳总结，建议增加一小段总结，明确现有系统不足，进一步突出本系统的创新 / 实用定位。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 9
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "论文组织架构：表述基本合格，注意个别语句口语化，书面化润色。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 5
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "（二）相关理论和技术",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "论文正文提到使用 SpringBoot，但是 2.1 Java 简介小节没有专门介绍 SpringBoot 框架，只在摘要、绪论出现，建议增加SpringBoot 框架独立介绍小节，说明框架特点以及为什么选用该框架。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 10
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "B/S 模式介绍尚可，可以简单对比 C/S，进一步说明为什么本系统选用 B/S 适配养殖场场景。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "（三）系统分析",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "功能需求分析：文中有提到用例图，但正文没有对用例图文字解读，建议简单描述两张用例图的业务含义。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "需求分析",
+      "category_id": "requirements",
+      "category_score": 4
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "非功能需求：性能、安全、易用性内容完整；可以补充系统可维护性需求描述。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "需求分析",
+      "category_id": "requirements",
+      "category_score": 12
+    },
+    {
+      "id": "op12",
+      "author": null,
+      "text": "（四）系统设计",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op13",
+      "author": null,
+      "text": "ER 图：各个实体单独实体图较多，整体 ER 图已经提供；注意 ER 图规范，实体之间联系的基数标注检查。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "op14",
+      "author": null,
+      "text": "数据库逻辑结构：",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op15",
+      "author": null,
+      "text": "表字段命名使用拼音，本科论文尽量建议英文字段名；若保留拼音，需要在文中说明选用拼音命名的原因。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 4
+    },
+    {
+      "id": "op16",
+      "author": null,
+      "text": "部分表缺少外键设计说明，奶牛、用药记录、牛舍之间业务关联，应说明外键约束逻辑。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op17",
+      "author": null,
+      "text": "长文本类型longtext使用，说明使用场景；图片只存储路径这点写的很好，继续保留。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "数据库设计",
+      "category_id": "db_design",
+      "category_score": 4
+    },
+    {
+      "id": "op18",
+      "author": null,
+      "text": "系统流程图（图 4.2）流程图逻辑有瑕疵，该流程图不能够完整表达系统业务，只是业务片段，建议重画或者补充文字说明流程图的适用场景。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op19",
+      "author": null,
+      "text": "（五）系统实现（第五章）",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op20",
+      "author": null,
+      "text": "代码部分：粘贴的部分代码片段存在部分旧版 MyBatisPlus 语法（EntityWrapper），该类已经过时；论文中应简单说明，或者在文字中说明项目使用版本；代码不要大段堆砌，只保留核心片段，增加代码文字注释说明。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 4
+    },
+    {
+      "id": "op21",
+      "author": null,
+      "text": "部分截图说明文字简单，部分图片编号引用出现 “如图 xxx” 但是图片缺失，核对全文图片与正文引用对应关系。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "理论运用",
+      "category_id": "theory_apply",
+      "category_score": 4
+    },
+    {
+      "id": "op22",
+      "author": null,
+      "text": "模块实现中业务逻辑描述：例如删除奶牛校验关联用药记录、饲料出入库事务处理，这部分业务逻辑写的不错，继续保留；统计模块，说明前端图表使用什么组件（如 ECharts）。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "内容侧重",
+      "category_id": "content_focus",
+      "category_score": 4
+    },
+    {
+      "id": "op23",
+      "author": null,
+      "text": "（六）系统测试",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op24",
+      "author": null,
+      "text": "测试用例表格：“实际结果” 全部填写与预期一致，建议增加 12 个异常用例，体现缺陷发现过程，和后面测试发现的 bug 对应。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 4
+    },
+    {
+      "id": "op25",
+      "author": null,
+      "text": "性能测试仅简单描述，缺少 JMeter 测试数据表格，建议补充简单测试数据表。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 4
+    },
+    {
+      "id": "op26",
+      "author": null,
+      "text": "测试结论：写了 3 个 bug 修复，很好；可以增加回归测试说明，缺陷修复后重新验证通过。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "结论与展望",
+      "category_id": "conclusion",
+      "category_score": 2
+    },
+    {
+      "id": "op27",
+      "author": null,
+      "text": "（七）结语与参考文献",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op28",
+      "author": null,
+      "text": "结语：总结、不足、展望内容完整。不足写了缺少产奶、预警、移动端；展望可以写得更加具体。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "结论与展望",
+      "category_id": "conclusion",
+      "category_score": 4
+    },
+    {
+      "id": "op29",
+      "author": null,
+      "text": "参考文献：",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op30",
+      "author": null,
+      "text": "参考文献 [1] 的年份 2026，当前时间 2026，该期刊尚未出版，需要更换真实可检索的文献。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op31",
+      "author": null,
+      "text": "参考文献格式统一，期刊、学位论文、外文文献格式严格按照 GB/T7714 格式调整。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 8
+    },
+    {
+      "id": "op32",
+      "author": null,
+      "text": "（八）格式、行文通用问题",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "未分类",
+      "category_id": "uncategorized",
+      "category_score": 0
+    },
+    {
+      "id": "op33",
+      "author": null,
+      "text": "部分小标题序号格式：出现 “（11）统计信息管理”，应该统一中文顿号序号：（十一）统计信息管理，全文序号统一规范。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op34",
+      "author": null,
+      "text": "部分语句口语化，文字进行通读修改，删除重复啰嗦语句。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "内容删减",
+      "category_id": "content_removal",
+      "category_score": 4
+    },
+    {
+      "id": "op35",
+      "author": null,
+      "text": "图片：所有图片需要图题，图注，保证图文一一对应，不要出现正文引用图片但是图片缺失。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "论证闭环",
+      "category_id": "logic_closure",
+      "category_score": 4
+    },
+    {
+      "id": "op36",
+      "author": null,
+      "text": "论文封面、目录检查，补全分校、学习中心、入学时间、指导教师等封面空白信息。",
+      "origin": "docx-body",
+      "source_file": "主要存在问题及修改意见 (1)_20261028185014A811 (1).docx",
+      "section": null,
+      "category": "目录更新",
+      "category_id": "toc",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "docx-body": 36
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "二轮修改：按10.28意见新增SpringBoot小节、异常用例12条、JMeter表、回归说明；重绘图4.2；Word实际分页53页；封面4项按用户要求留空"
+}

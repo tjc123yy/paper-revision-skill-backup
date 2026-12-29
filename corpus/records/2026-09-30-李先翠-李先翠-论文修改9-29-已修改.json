@@ -1,0 +1,42 @@
+{
+  "id": "2026-09-30-李先翠-李先翠-论文修改9-29-已修改",
+  "date": "2026-09-30",
+  "student": "李先翠",
+  "major": "药学",
+  "major_source": "explicit",
+  "level": "开放教育本科",
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "李先翠-论文修改9.29_已修改.docx",
+    "bytes": 38088,
+    "sha256": "6c27f20efa51785bddc4cd4eb70b98b70c630bb3021b3196b7bf7ac0aacccb3c"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "参考文献需要15个，知网真实可查的，近5年的",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 6
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "仅一条意见：参考文献需15个知网真实可查近5年文献。原10条（含2019/2020超出5年）全替换为15条2021-2026已核验文献，按正文首次引用顺序编号，正文插18处共24个上标引用；顺带修正封面学号/姓名互换笔误；写updateFields刷新目录。"
+}

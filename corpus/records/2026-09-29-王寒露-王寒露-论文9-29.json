@@ -1,0 +1,303 @@
+{
+  "id": "2026-09-29-王寒露-王寒露-论文9-29",
+  "date": "2026-09-29",
+  "student": "王寒露",
+  "major": "计算机科学与技术",
+  "major_source": "map:student",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "王寒露-论文9.29.docx",
+    "bytes": 2508650,
+    "sha256": "d09c6a451909ad394f0576583d0461cfacf6db641dfe8186559754bc40c88133"
+  },
+  "comment_count": 25,
+  "comments": [
+    {
+      "id": "0",
+      "author": "Administrator",
+      "date": "2026-09-28T09:14:02Z",
+      "text": "语言再精炼一些，不要口语化，主要交代选题的目的意义，采用的技术路线和实现的主要功能，字数控制在300字左右。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 5
+    },
+    {
+      "id": "1",
+      "author": "Administrator",
+      "date": "2026-09-28T09:15:24Z",
+      "text": "英文摘要同中文摘要内容保持一致。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 6
+    },
+    {
+      "id": "2",
+      "author": "Administrator",
+      "date": "2026-09-28T09:18:07Z",
+      "text": "全部改完后，更新目录。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "目录更新",
+      "category_id": "toc",
+      "category_score": 2
+    },
+    {
+      "id": "3",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "4",
+      "author": "Administrator",
+      "date": "2026-09-28T10:02:24Z",
+      "text": "各章内的两级标题不加粗，都改过来。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "标题格式",
+      "category_id": "title_format",
+      "category_score": 4
+    },
+    {
+      "id": "5",
+      "author": "Administrator",
+      "date": "2026-09-28T09:28:57Z",
+      "text": "这部分内容在更换参考文献后重新撰写。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "6",
+      "author": "Administrator",
+      "date": "2026-09-28T09:21:11Z",
+      "text": "补充文章结构安排，共有几章，每章的主要内容是什么。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "结构安排",
+      "category_id": "structure",
+      "category_score": 12
+    },
+    {
+      "id": "7",
+      "author": "Administrator",
+      "date": "2026-09-28T09:21:02Z",
+      "text": "内容更新一下。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 4
+    },
+    {
+      "id": "8",
+      "author": "Administrator",
+      "date": "2026-09-28T10:00:26Z",
+      "text": "这章内容太少，上网查最新的资料，然后归纳总结，简单交代下每个技术的发展历程、技术特点及适用的场景，也就是告诉读者你为什么要选择这个技术。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 7
+    },
+    {
+      "id": "9",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "10",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "11",
+      "author": "Administrator",
+      "date": "2026-09-28T10:03:15Z",
+      "text": "各章内的两级标题不加粗，都改过来。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "标题格式",
+      "category_id": "title_format",
+      "category_score": 4
+    },
+    {
+      "id": "12",
+      "author": "Administrator",
+      "date": "2026-09-28T10:04:15Z",
+      "text": "逗号改为顿号。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "标点符号",
+      "category_id": "punctuation",
+      "category_score": 4
+    },
+    {
+      "id": "13",
+      "author": "Administrator",
+      "date": "2026-09-28T10:05:01Z",
+      "text": "同上标点改成顿号。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "标点符号",
+      "category_id": "punctuation",
+      "category_score": 4
+    },
+    {
+      "id": "14",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "15",
+      "author": "Administrator",
+      "date": "2026-09-28T10:06:41Z",
+      "text": "图与上面文字描述部分不一致，改。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 5
+    },
+    {
+      "id": "16",
+      "author": "Administrator",
+      "date": "2026-09-28T10:09:01Z",
+      "text": "补充各实体间存在的联系，此外员工、领导、薪酬3个实体中均有“部门”属性，是否存在冗余信息?要不要单独定义一个“部门”实体？",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 4
+    },
+    {
+      "id": "17",
+      "author": "Administrator",
+      "date": "2026-09-28T10:07:40Z",
+      "text": "语句不通顺。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 2
+    },
+    {
+      "id": "18",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "19",
+      "author": "Administrator",
+      "date": "2026-09-21T15:45:29Z",
+      "text": "补充一段本章综述，简单交代下要干什么或为什么干，引出后文。每章开始前都要补充。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "章首综述",
+      "category_id": "chapter_review",
+      "category_score": 8
+    },
+    {
+      "id": "20",
+      "author": "Administrator",
+      "date": "2026-09-28T10:31:40Z",
+      "text": "本章前面只交代了功能测试，缺性能测试，补充这方面的内容。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 8
+    },
+    {
+      "id": "21",
+      "author": "Administrator",
+      "date": "2026-09-28T10:32:18Z",
+      "text": "重新撰写小结。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "结论与展望",
+      "category_id": "conclusion",
+      "category_score": 2
+    },
+    {
+      "id": "22",
+      "author": "Administrator",
+      "date": "2026-09-28T10:32:46Z",
+      "text": "本章虽分了两小节来写，但内容太少，还需进一步充实。总结部分主要交代系统实现了哪些功能，还有哪些不足？展望是针对上述不足对未来改进的地方提出一些展望。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "内容单薄",
+      "category_id": "content_thin",
+      "category_score": 6
+    },
+    {
+      "id": "23",
+      "author": "Administrator",
+      "date": "2026-09-28T09:25:06Z",
+      "text": "重新撰写，要实事求是，改为仿宋字体，",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "致谢",
+      "category_id": "acknowledgement",
+      "category_score": 2
+    },
+    {
+      "id": "24",
+      "author": "Administrator",
+      "date": "2026-09-28T09:26:41Z",
+      "text": "参考文献有些陈旧，查阅近5年的相关文献，并在前文引用处正确标出。",
+      "origin": "docx-comment",
+      "source_file": "王寒露-论文9.29.docx",
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 7
+    }
+  ],
+  "origin_counts": {
+    "docx-comment": 25
+  },
+  "commentMarkers": {
+    "commentRangeStart": 19,
+    "commentRangeEnd": 19,
+    "commentReference": 25
+  },
+  "verification": null,
+  "notes": ""
+}

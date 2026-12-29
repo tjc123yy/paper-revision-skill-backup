@@ -1,0 +1,174 @@
+{
+  "id": "2026-10-04-张腾飞-2413001210605-张腾飞-基于Spring-Boot的高校学生心理危机防控与干预系统的设计与实现-计算机科学与技术(1)-已修改",
+  "date": "2026-10-04",
+  "student": "张腾飞",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "普通本科",
+  "ptype": "系统实现型",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "2413001210605_张腾飞_基于Spring Boot的高校学生心理危机防控与干预系统的设计与实现_计算机科学与技术(1)_已修改.docx",
+    "bytes": 9114859,
+    "sha256": "b229c6f3f6beded3788f3a8bd754f5e6a0ddedc57daa8f21c1619f0698b3276c"
+  },
+  "comment_count": 13,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "1、题目中\"SpringBoot\"（无空格）与正文中\"Spring Boot\"（有空格）写法不统一，建议全文统一为\"Spring Boot\"（含空格），与官方框架名称一致。同时摘要中关键词也使用了\"SpringBoot\"（无空格），需同步修正。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "技术表述一致",
+      "category_id": "tech_consistency",
+      "category_score": 21
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "2、但参考文献列表仅包含[1]至[17]共17篇，[18]、[19]、[20]均未在参考文献列表中列出",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "需要么补充这三篇参考文献，要么删除正文中的对应引用标注",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "3、表3-4正文引用错误（较严重）：",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 6
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "正文写\"（5）学生表如表3-4所示\"，但该表标题为\"表3-5 学生表结构\"",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 3
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "前一个表(4)已经是\"表3-4 心理咨询表结构\"，此处应为\"表3-5\"",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 8
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "正文引用编号与表格标题编号不一致",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 11
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "4、图3-15标题错误（较严重）：",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "标题格式",
+      "category_id": "title_format",
+      "category_score": 2
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "正文描述\"(7）心理咨询实体图如图3-15所示\"，但图3-15的标题写的是\"心理预警实体图\"",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 2
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "而图3-13已经是\"心理预警实体图\"，属于重复标题",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 2
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "图3-15应更正为\"心理咨询实体图\"",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "概念与理论",
+      "category_id": "concept_theory",
+      "category_score": 2
+    },
+    {
+      "id": "op12",
+      "author": null,
+      "text": "5、参考文献主题不匹配[7][8][9][10]与心理危机主题无关",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op13",
+      "author": null,
+      "text": "6、语言表达，句式重复、口语化",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 3
+    }
+  ],
+  "origin_counts": {
+    "txt": 13
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "6条意见：术语统一SpringBoot->Spring Boot；补[18][19][20]并插[19]上标；表3-4->表3-5；图3-15题注改心理咨询实体图；替换[7]-[10]为同主题近5年真实文献；语言表达去套语/口语化/直引号/错标附录。"
+}

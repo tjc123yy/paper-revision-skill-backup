@@ -20,7 +20,7 @@ import docxlib as D
 
 # 非学生论文目录
 SKIP_DIRS = {'.preview', '.runtime', '123-repo', 'paper-revision',
-             '_task', '_task_学生Q', '_work', 'tpl', 'output'}
+             '_task', '_task_金兴', '_work', 'tpl', 'output'}
 
 
 def iter_papers(root):
@@ -193,7 +193,7 @@ def backfill_platform(records_dir=None):
 
 
 def backfill_opinions(root, records_dir=None, split_mode='auto'):
-    """采集意见目录 + 散落在学生文件夹里的意见文件（如 学生D\\修改意见.txt）。
+    """采集意见目录 + 散落在学生文件夹里的意见文件（如 许峻华\\修改意见.txt）。
 
     图片/pdf 会在记录里留下 pending 条目，等 agent 用 read_image 转写后再重跑。
     """

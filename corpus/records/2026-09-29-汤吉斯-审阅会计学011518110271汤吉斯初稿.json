@@ -1,0 +1,380 @@
+{
+  "id": "2026-09-29-汤吉斯-审阅会计学011518110271汤吉斯初稿",
+  "date": "2026-09-29",
+  "student": "汤吉斯",
+  "major": "会计学",
+  "major_source": "map:student",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "审阅会计学011518110271汤吉斯初稿.docx",
+    "bytes": 95980,
+    "sha256": "d0282b1ce7f35bb55aa54aaf8d8a5fc08539f06ceebad0ac3a3f4243bfed8ac2"
+  },
+  "comment_count": 32,
+  "comments": [
+    {
+      "id": "0",
+      "author": "黄梅",
+      "date": "2026-09-12T10:54:00Z",
+      "text": "总体意见：1.论文整体分析比较单薄，分析不深入，论文观点缺乏有力的数据或案例支持，需要认真修改，具体修改建议见文中标注，请认真按要求修改。2.论文格式不完全符合我校毕业论文要求，请按我校毕业论文格式要求进行全面修改完善。尤其注意封面、中英文摘要与关键词、目录、各级标题的字体与字号、正文字体字号与行间距、页眉页脚页码与参考文献的具体规定，务必要跟格式文件要求一致。3.修改后的论文建议自行进行知网查重，重复率不能超过15%。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 17
+    },
+    {
+      "id": "1",
+      "author": "黄梅",
+      "date": "2026-09-13T08:17:00Z",
+      "text": "再次提交修改稿时，用最新的时间",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "时效性",
+      "category_id": "timeliness",
+      "category_score": 2
+    },
+    {
+      "id": "2",
+      "author": "黄梅",
+      "date": "2026-09-12T10:53:00Z",
+      "text": "摘要在全文修改完成以后，再进行重新的表述，摘要主要包括研究背景、研究主要内容与主要观点，以及研究的主要创新点这几部分，具体内容与要求请参见我校毕业论文格式要求。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 10
+    },
+    {
+      "id": "3",
+      "author": "黄梅",
+      "date": "2026-09-13T08:20:00Z",
+      "text": "各级标题的格式不对，请参见我校毕业论文格式文件要求进行修改",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 13
+    },
+    {
+      "id": "4",
+      "author": "黄梅",
+      "date": "2026-09-12T10:05:00Z",
+      "text": "数据缺少来源标注，“业务覆盖一百七十多个国家与地区、年销售收入超过七千亿元人民币”应注明来源",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 6
+    },
+    {
+      "id": "5",
+      "author": "黄梅",
+      "date": "2026-09-13T08:21:00Z",
+      "text": "页面设置。正文版面设置基本限定值如下：页边距为上3cm、下2.5㎝、左2.5cm、右2cm；正文字体为小四号宋体；全部文本的基本行间距统一设为1.25倍，部分地方按本规范的特殊要求处理。 页眉设置。页眉统一标示“中南财经政法大学2026届本科生毕业论文（设计）”字样，小五号字，宋体，居中，“届次”必须用阿拉伯数码字标示。封面不设页眉。 页脚设置。论文正文的页脚，从“导论”部分开始，直到“后记”部分为止，连续采用“1”、“2”、“3”……等阿拉伯数字顺序编号标示页码，左右各加一连字符“-”，小五号字，宋体，如“-1-”（可自动插入），居中排列。此外，“作者声明”与“论文（设计）题目及署名”不设页脚，“中文摘要及关键词”、“外（英）文摘要及关键词”和“目录”的页脚设置要求均同正文，但各自起序，互不连续。注意页面以及页码设置要符合要求。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "页面与页码",
+      "category_id": "page_layout",
+      "category_score": 18
+    },
+    {
+      "id": "6",
+      "author": "黄梅",
+      "date": "2026-09-12T10:09:00Z",
+      "text": " “规范层面”的表述偏抽象，建议改为“对策层面”或“启示层面”。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 8
+    },
+    {
+      "id": "7",
+      "author": "黄梅",
+      "date": "2026-09-12T10:10:00Z",
+      "text": " “填补机理空白”表述过大，建议改为“提供单案例补充”。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 4
+    },
+    {
+      "id": "8",
+      "author": "黄梅",
+      "date": "2026-09-12T10:11:00Z",
+      "text": "国内外研究综述偏简略。国外部分缺少近五年文献，国内部分对华为案例研究的梳理不足。补充2020—2026年内部审计数字化、三线模型、风险管理有效性文献，以及增加对华为内部控制、审计实践相关学术文献的评述另外研究综述缺少“研究评述”或“研究缺口”的明确总结。建议增加一段，指出已有研究不足和本文切入点。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 20
+    },
+    {
+      "id": "9",
+      "author": "黄梅",
+      "date": "2026-09-12T10:12:00Z",
+      "text": "研究方法采用单案例研究法，案例选择理由和数据验证不足，应具体说明案例选择的理由、数据来源、数据交叉验证方式和研究局限。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "研究方法",
+      "category_id": "method",
+      "category_score": 16
+    },
+    {
+      "id": "10",
+      "author": "黄梅",
+      "date": "2026-09-12T10:13:00Z",
+      "text": "过于抽象简单，要说明正文的具体研究框架，补充技术路线图或分析框架图",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 6
+    },
+    {
+      "id": "11",
+      "author": "黄梅",
+      "date": "2026-09-12T10:15:00Z",
+      "text": "本部分引用概念很多，要以注释形式说明概念的来源。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "12",
+      "author": "黄梅",
+      "date": "2026-09-12T10:23:00Z",
+      "text": "内部审计与风险管理关系缺少文献依据，为“评价者、建议者、协同者”三重角色补充文献",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "13",
+      "author": "黄梅",
+      "date": "2026-09-12T10:18:00Z",
+      "text": "理论基础部分整体偏“介绍型”，缺少“本文如何运用这些理论”的说明。建议增加“理论分析框架”一节，说明理论如何用于后文",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "理论运用",
+      "category_id": "theory_apply",
+      "category_score": 13
+    },
+    {
+      "id": "14",
+      "author": "黄梅",
+      "date": "2026-09-12T10:16:00Z",
+      "text": "COSO ERM框架介绍较完整，但与后文华为案例的对应关系不够明确。增加“本文如何运用COSO ERM分析华为”的说明",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "理论运用",
+      "category_id": "theory_apply",
+      "category_score": 8
+    },
+    {
+      "id": "15",
+      "author": "黄梅",
+      "date": "2026-09-12T10:17:00Z",
+      "text": "三线模型与案例对应不明确。，但应说明2020年新模型与旧三道防线模型的区别，说明华为三线如何划分，内部审计如何体现第三线职能",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "理论运用",
+      "category_id": "theory_apply",
+      "category_score": 5
+    },
+    {
+      "id": "16",
+      "author": "黄梅",
+      "date": "2026-09-12T10:18:00Z",
+      "text": "风险导向内部审计理论介绍较简洁，但缺少代表性文献支撑，如IIA标准、国内学者研究等。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 9
+    },
+    {
+      "id": "17",
+      "author": "黄梅",
+      "date": "2026-09-12T10:26:00Z",
+      "text": "华为风险类型判断缺少来源，要为制裁、合规、汇率等风险判断判断注明来源或者是判断标准",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "18",
+      "author": "黄梅",
+      "date": "2026-09-12T10:28:00Z",
+      "text": "华为内部术语来源要予以交待。可以以注释的形式来说明数据或观点来源，注释具体的格式要求参见格式文件。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 8
+    },
+    {
+      "id": "19",
+      "author": "黄梅",
+      "date": "2026-09-12T10:29:00Z",
+      "text": "内部审计定位关键判断缺少佐证，为“直接向审计委员会汇报”“不受管理层干预”等补充公开资料。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 6
+    },
+    {
+      "id": "20",
+      "author": "黄梅",
+      "date": "2026-09-12T10:29:00Z",
+      "text": "本部分缺少对内部审计与业务部门冲突、审计独立性实际受限等问题的分析。建议增加内部审计与业务部门冲突、独立性实际受限的讨论，同时案例证据多来自公开报道或推断，建议增加年报、可持续发展报告、白皮书等来源标注。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 4
+    },
+    {
+      "id": "21",
+      "author": "黄梅",
+      "date": "2026-09-12T10:31:00Z",
+      "text": "事前预防缺少具体案例，增加审计计划、风险监测、决策前置介入的具体案例",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "案例支撑",
+      "category_id": "case_support",
+      "category_score": 2
+    },
+    {
+      "id": "22",
+      "author": "黄梅",
+      "date": "2026-09-12T10:31:00Z",
+      "text": "事中监督关键细节缺少来源，为“24小时内报告”等补充来源或者是具体案例",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "23",
+      "author": "黄梅",
+      "date": "2026-09-12T10:32:00Z",
+      "text": "事后评价缺少整改效果数据，增加整改销号、风险数据库应用的具体案例或数据",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "24",
+      "author": "黄梅",
+      "date": "2026-09-12T10:40:00Z",
+      "text": "数字化平台数据缺少来源，为“PB级数据”等补充来源。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    },
+    {
+      "id": "25",
+      "author": "黄梅",
+      "date": "2026-09-12T10:41:00Z",
+      "text": "数字化平台缺少实际名称，补充华为智慧审计平台等公开名称或证据",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "案例支撑",
+      "category_id": "case_support",
+      "category_score": 10
+    },
+    {
+      "id": "26",
+      "author": "黄梅",
+      "date": "2026-09-12T10:42:00Z",
+      "text": "人才培养关键判断缺少佐证，为轮岗、职业道德约束等补充公开资料",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 6
+    },
+    {
+      "id": "27",
+      "author": "黄梅",
+      "date": "2026-09-12T10:43:00Z",
+      "text": "审计质量评价缺少指标，建议增加具体评价指标或案例",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "案例支撑",
+      "category_id": "case_support",
+      "category_score": 2
+    },
+    {
+      "id": "28",
+      "author": "黄梅",
+      "date": "2026-09-12T10:49:00Z",
+      "text": "“底气”偏口语化，建议改为“制度保障”。",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 3
+    },
+    {
+      "id": "29",
+      "author": "黄梅",
+      "date": "2026-09-12T10:50:00Z",
+      "text": "缺少对华为内部审计失败案例或争议事件的讨论，批判性不足。要进一步补充",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "批判性",
+      "category_id": "criticality",
+      "category_score": 8
+    },
+    {
+      "id": "30",
+      "author": "黄梅",
+      "date": "2026-09-12T10:38:00Z",
+      "text": "启示偏原则化，建议增加实施路径和优先级",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "可操作性",
+      "category_id": "actionability",
+      "category_score": 7
+    },
+    {
+      "id": "31",
+      "author": "黄梅",
+      "date": "2026-09-12T10:45:00Z",
+      "text": "参考文献数量偏少。中文文献以普通期刊和会议论文为主，顶级期刊文献偏少。外文文献缺失，与论文引用IIA、COSO等国际框架不匹配，经典文献和权威文献不足。参考文献格式为符合要求。要求补充近五年的国内外经典文献，并按要求调整论文格式",
+      "origin": "docx-comment",
+      "source_file": "审阅会计学011518110271汤吉斯初稿.docx",
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 20
+    }
+  ],
+  "origin_counts": {
+    "docx-comment": 32
+  },
+  "commentMarkers": {
+    "commentRangeStart": 32,
+    "commentRangeEnd": 32,
+    "commentReference": 32
+  },
+  "verification": null,
+  "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+  "id": "platform-rev2",
+  "date": null,
+  "student": null,
+  "major": "unknown",
+  "major_source": "unknown",
+  "level": null,
+  "ptype": null,
+  "source": "platform-db",
+  "docx": {
+    "name": "外部样例.docx",
+    "bytes": null,
+    "sha256": null
+  },
+  "comment_count": 2,
+  "comments": [
+    {
+      "id": "opinion",
+      "author": "platform",
+      "origin": "platform-opinion",
+      "text": "语气改得更正式",
+      "section": null,
+      "source_file": "外部样例.docx",
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 2
+    },
+    {
+      "id": "item0",
+      "author": "platform",
+      "origin": "platform-changelog",
+      "text": "所有问题描述必须补充具体数据支撑",
+      "section": "前言",
+      "source_file": "外部样例.docx",
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "platform-opinion": 1,
+    "platform-changelog": 1
+  },
+  "commentMarkers": null,
+  "verification": null,
+  "notes": "由平台 revisions#2 只读导入"
+}

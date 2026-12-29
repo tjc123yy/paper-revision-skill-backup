@@ -1,0 +1,32 @@
+{
+  "id": "opinions-许峻华-修改意见-txt",
+  "date": null,
+  "student": "许峻华",
+  "major": "计算机科学与技术",
+  "major_source": "map:student",
+  "level": null,
+  "ptype": null,
+  "source": "opinion-intake",
+  "docx": null,
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "不足之处在于部分章节的衔接略显生硬，部分数据的处理与分析过程交代不够详细。望在修改中，进一步优化章节逻辑，完善数据分析过程，提升论文的整体质量。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "pending": [],
+  "opinion_dir": "许峻华\\修改意见.txt",
+  "verification": null,
+  "notes": "来自意见目标 许峻华\\修改意见.txt"
+}

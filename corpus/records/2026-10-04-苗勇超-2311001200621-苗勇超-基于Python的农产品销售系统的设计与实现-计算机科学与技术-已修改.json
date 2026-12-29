@@ -1,0 +1,163 @@
+{
+  "id": "2026-10-04-苗勇超-2311001200621-苗勇超-基于Python的农产品销售系统的设计与实现-计算机科学与技术-已修改",
+  "date": "2026-10-04",
+  "student": "苗勇超",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "2311001200621_苗勇超_基于Python的农产品销售系统的设计与实现_计算机科学与技术_已修改.docx",
+    "bytes": 6790507,
+    "sha256": "6cf1dd8f6b076ffab7b4b02cf632fbc0bd812c4e760e0419af7f88be29c2f355"
+  },
+  "comment_count": 12,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "封面学号与学籍不一致，请核对更正确封面学号。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "封面信息",
+      "category_id": "cover_info",
+      "category_score": 8
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "图片未居中，如图4-1，5-1。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 10
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "可行性分析虚构夸大：3.1经济/技术可行性出现\"Hyperledger Fabric区块链溯源、智能合约、防伪验证成功率100%\"\"LBS智能分仓算法\"\"AI品控模型\"\"Kubernetes容器化部署\"\"TensorFlow Serving\"\"跨地域多活部署\"\"银行无抵押数据画像\"等，与系统实际实现（Django商城）严重脱节且无任何实现与测试证据，请删除并据实改写。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "表述与实现不符",
+      "category_id": "impl_mismatch",
+      "category_score": 7
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "安全测试数据自相矛盾：6.5安全性测试称\"共设计15条测试用例\"，6.6.1却称\"安全审查（19项）\"且合计122项（86+5+12+19），请核对并统一安全用例数量。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "代码安全漏洞与鉴权机制不一致：附录使用eval(cache_data.decode())反序列化缓存数据（存在代码注入风险）、JWT密钥硬编码\"SECRET_KEY\"；正文5.2.1称\"前端Token存储localStorage、后端中间件鉴权\"，附录AuthMiddleware却只用session且仅判断路径包含\"/admin\"，前后不一致，请修复安全实现并统一鉴权机制。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 26
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "密码方案表述与实现不符：正文称\"对用户密码采用MD5加密算法\"，代码用Django check_password（默认PBKDF2，非MD5），且MD5非\"先进加密\"，请统一密码加密方案表述与实现。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "表述与实现不符",
+      "category_id": "impl_mismatch",
+      "category_score": 27
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "代码错误：多处\"data = request.JSON\"（Django无request.JSON属性，应为json.loads(request.body)），附录jwt.encode使用字符串密钥（PyJWT需bytes），属明显不可运行代码，请修正并确保可运行。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "代码缺陷",
+      "category_id": "code_defect",
+      "category_score": 30
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "图表题注错误：图4-18题注误标\"订单实体属性图\"（应为收货地址实体属性图，与图4-17重复）；实体编号\"6. 收货地址\"后又\"6. 评论\"重复；图5-12与图5-13题注均注为\"后台商品反馈信息图\"；表6-6题注重复出现两次；\"表4.2\"（点号）与\"表4-1\"（连字符）编号格式不统一，请逐项更正。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 5
+    },
+    {
+      "id": "op9",
+      "author": null,
+      "text": "创新点未落地：摘要与1.4创新点\"拍照识品、一键上架、语音填报\"\"集成第三方AI接口\"\"智能推荐\"\"WebSocket公告推送\"等在正文与代码中无实现；评论违规词库为占位符（forbidden_words = ['违规1','违规2','违规3']）；支付\"对接支付宝/微信\"无回调实现代码，请据实补充或删改。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "表述与实现不符",
+      "category_id": "impl_mismatch",
+      "category_score": 14
+    },
+    {
+      "id": "op10",
+      "author": null,
+      "text": "参考文献问题：文后参考文献20条无编号（正文却引用[1]-[20]）；[19]为\"Correction to 'Effect of Deregulation...'\"（巴西药物销售数据勘误）与农产品销售无关；正文引用[18][19][20]处内容与文献主题不匹配；[18]著录格式问题，请规范著录并核对引文对应。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 6
+    },
+    {
+      "id": "op11",
+      "author": null,
+      "text": "数据库设计缺口：运营管理模块的广告表（b_ad）、公告表（b_notice）在代码中出现，但4.3.2逻辑结构设计仅给出7张核心表+数据字典、未包含上述两表，请补全表设计。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op12",
+      "author": null,
+      "text": "结论数据无来源：结束语称\"使滞销损失减少15%\"，正文无任何试运行数据来源，请删除或补充验证数据。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "来源标注",
+      "category_id": "source_citation",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 12
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": ""
+}

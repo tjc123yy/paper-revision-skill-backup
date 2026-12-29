@@ -1,0 +1,64 @@
+{
+  "id": "2026-09-30-李诚汝-备份-终稿第五稿",
+  "date": "2026-09-30",
+  "student": "李诚汝",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "普通本科",
+  "ptype": "系统设计型",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "_备份_终稿第五稿.docx",
+    "bytes": 3999108,
+    "sha256": "c13caf718f3a7555d43bae6c4ef39e9eabcf496f1e117c500737fc6798de0b38"
+  },
+  "comment_count": 3,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "论文格式要求里好像需要绘制论文结构图",
+      "origin": "docx-body",
+      "source_file": "李诚汝-修改意见.docx",
+      "section": null,
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 4
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "格式里要求一级标题上面要空两行，这最新一版里全是有问题的",
+      "origin": "docx-body",
+      "source_file": "李诚汝-修改意见.docx",
+      "section": null,
+      "category": "标题格式",
+      "category_id": "title_format",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "有关文内引用这一块我有点不太理解，所以问了ai，格式要求的意思应该是正式公开发表的文献，不用做注脚引用，文内加角标就行了，再就是角标的字体要求好像是宋体",
+      "origin": "docx-body",
+      "source_file": "李诚汝-修改意见.docx",
+      "section": null,
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 4
+    }
+  ],
+  "origin_counts": {
+    "docx-body": 3
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按导师批注修改：重绘前端功能模块图与系统总体E-R图（原为JPEG压缩截图）；新增1.6研究内容与研究方法+图1-1研究技术路线图；按学校格式规范统一全篇（章标题段前24磅空两行、正文宋体小四行距20磅首行缩进2字符）；正文补42处上标角标；文后参考文献整体替换为26条2022-2026年已核验文献；第5章补测试环境/测试方法/性能测试小节+表5-2；全文增补约1.1万字"
+}

@@ -102,9 +102,10 @@ def main():
                         % (ref_order, len(ref_order) - 1))
 
     # ---- 3. 定义顺序 == 引用顺序 ----
-    # 2026-12-27 本地补丁：无脚注的文档没有 word/footnotes.xml，原版会 KeyError 崩溃
+    # 2026-12-29 补丁：无脚注的文档没有 word/footnotes.xml，原版会 KeyError 崩溃
     fnroot = None
     defs = []
+    types = []
     if 'word/footnotes.xml' not in z.namelist():
         if ref_order:
             problems.append('文档有 %d 个脚注引用，但缺少 word/footnotes.xml' % len(ref_order))
@@ -116,9 +117,7 @@ def main():
             problems.append('footnotes.xml 定义顺序 != 文档引用顺序：定义 %s / 引用 %s'
                             % (defs, ref_order))
 
-    # ---- 4. separator ----
-    types = []
-    if fnroot is not None:
+        # ---- 4. separator ----
         types = [f.get(D.qn('type')) for f in fnroot.iter(D.qn('footnote'))
                  if f.get(D.qn('type'))]
         for need in ('separator', 'continuationSeparator'):

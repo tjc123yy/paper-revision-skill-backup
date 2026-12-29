@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-05-邹卫星-邹卫星-论文-已修改",
+  "date": "2026-10-05",
+  "student": "邹卫星",
+  "major": "机械设计制造及自动化",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "邹卫星-论文_已修改.docx",
+    "bytes": 34240,
+    "sha256": "f05e91f9e504b31f1434f22a2157abdc8f79e6c226b99dcce8a9e6599f3e8264"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "12篇近5年真实文献+正文12处上标引用；用户指出角标须在句末标点之前(而非之后)，已修正并写入技能(docxlib.insert_superscript_citation/check_citation_placement)"
+}

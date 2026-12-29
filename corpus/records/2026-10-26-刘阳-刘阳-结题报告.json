@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-26-刘阳-刘阳-结题报告",
+  "date": "2026-10-26",
+  "student": "刘阳",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "结题验收报告",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "刘阳-结题报告.docx",
+    "bytes": 16346,
+    "sha256": "03de918c31ede2a42bfd5c9db51e13ebe981c8e76e4baf4e29cb11e5d8e3c912"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "据论文反填新疆开放大学《结题验收报告》空白模板：整份文档是一张4行表，正文在R2合并格内（原35段=三栏目标题+空占位），清空后按h/b/p重建；行距 line=312 exact + snapToGrid=0 对齐 docGrid linePitch=312，Word 与 LibreOffice 同为3页。完成情况全部取论文可核查数字（图4-1~4-22、图5-1~5-24、表4-1~4-4、17条用例、四大模块15项功能、12篇2024年文献）；存在的问题写论文实有缺陷（JSP章节与技术栈不符、图4-2/图4-19图注错位、无致谢、封面信息留空、无性能测试）。"
+}

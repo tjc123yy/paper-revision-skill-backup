@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-27-杜曼·斯哈克-杜曼·斯哈克-毕业论文开题报告",
+  "date": "2026-10-27",
+  "student": "杜曼·斯哈克",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "开题报告",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "杜曼·斯哈克-毕业论文开题报告.docx",
+    "bytes": 21815,
+    "sha256": "7fdcdb5215f0cd62cf012410deee99be02fe0a2df669014d11123ec539958fba"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "新疆开放大学5行表模板；纯文字、无代码、无系统设计；参考文献15条、近三年11条(73.3%)"
+}

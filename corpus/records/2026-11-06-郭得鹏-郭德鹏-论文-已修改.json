@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-06-郭得鹏-郭德鹏-论文-已修改",
+  "date": "2026-11-06",
+  "student": "郭得鹏",
+  "major": "机械制造设计及其自动化",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "郭德鹏-论文_已修改.docx",
+    "bytes": 1563134,
+    "sha256": "40b3858c3c08128e9bed093ede8dddd127d9321de5a4fba1ccd2837863d43283"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "5条批注：聚焦具体系统改造并补实物图、删设备归属、目录与内容字体字号对齐模板。网上CC授权实景图作为资料图片插入并明确标注非本项目实拍，不冒充项目现场。"
+}

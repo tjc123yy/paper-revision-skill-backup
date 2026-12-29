@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-26-胡亚玲-2451201200529-胡亚玲-脑卒中患者家属护理需求现状及影响因素分析-护理学-reviewed",
+  "date": "2026-10-26",
+  "student": "胡亚玲",
+  "major": "护理学",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "2451201200529_胡亚玲_脑卒中患者家属护理需求现状及影响因素分析_护理学_reviewed.docx",
+    "bytes": 91643,
+    "sha256": "a9221ae509bc6447fc5ca48eb366d007faa15e4027f62a006afa362c45f59801"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "成稿记录（无批注提交版，sha256 对交付件）；131 条批注语料见同日 reviewed_备份 记录。本轮新坑：换标题样式需补段落级 numId=0；页脚自适应文本框裁掉两位数页码；Word 另存后计数基线须重测；无 pywin32 用 PowerShell 驱动 Word 出 PDF（实参显式转型）；新增 dump_comments.py + check_comment_coverage.py 逐条覆盖率自检，抓到漏改的 #3 营利"
+}

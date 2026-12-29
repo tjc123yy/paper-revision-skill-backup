@@ -1,0 +1,109 @@
+{
+  "id": "opinions-李泽南-修改意见-txt",
+  "date": null,
+  "student": "李泽南",
+  "major": "汉语言文学（师范方向）",
+  "major_source": "map:student",
+  "level": null,
+  "ptype": null,
+  "source": "opinion-intake",
+  "docx": null,
+  "comment_count": 8,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "全文字数必须少于12000字。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "字数控制",
+      "category_id": "word_count",
+      "category_score": 9
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "目录格式不对。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "格式规范",
+      "category_id": "format_compliance",
+      "category_score": 3
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "第三大部分题目：吴小蒿女性意识的表现，“表现“改为“觉醒”",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "措辞修改",
+      "category_id": "wording_change",
+      "category_score": 4
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "关键词把《经山海》、吴小蒿删去，3-5个，可以添加“追求自我”、“承担社会责任”、“形成原因“”、“现实启示“为关键字。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "摘要与关键词",
+      "category_id": "abstract",
+      "category_score": 3
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "引言部分第三段：综上所述，已有研究为认识《经山海》以及吴小蒿形象奠定了基础，奠定了什么基础需要写明白。根据以上研究现状，本文将……该段全部删除，内容重复。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "内容删减",
+      "category_id": "content_removal",
+      "category_score": 7
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "第5页第一句改为：突围家庭束缚不是说吴小蒿否定了家庭的价值。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "措辞修改",
+      "category_id": "wording_change",
+      "category_score": 6
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "参考文献必须是近五年的，不少于10个。不能直接修改已有参考文献的时间作假。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op8",
+      "author": null,
+      "text": "更新目录和页码。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "页面与页码",
+      "category_id": "page_layout",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 8
+  },
+  "pending": [],
+  "opinion_dir": "李泽南\\修改意见.txt",
+  "verification": null,
+  "notes": "来自意见目标 李泽南\\修改意见.txt"
+}

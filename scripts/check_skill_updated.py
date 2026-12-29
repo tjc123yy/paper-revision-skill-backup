@@ -15,9 +15,9 @@
 退出码：0 = 五项齐全；1 = 有缺项（缺什么、怎么补都会打印出来）。
 
 用法：
-    python check_skill_updated.py --student 学生A
-    python check_skill_updated.py --student 学生A --docx "学生A/xxx_已修改.docx"
-    python check_skill_updated.py --student 学生A --since 2026-10-06T16:30
+    python check_skill_updated.py --student 汤吉斯
+    python check_skill_updated.py --student 汤吉斯 --docx "汤吉斯/xxx_已修改.docx"
+    python check_skill_updated.py --student 汤吉斯 --since 2026-10-06T16:30
 """
 import argparse
 import datetime as dt

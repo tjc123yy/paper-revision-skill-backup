@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-17-邓继兵-邓继兵-论文10-17-已修改",
+  "date": "2026-10-17",
+  "student": "邓继兵",
+  "major": "机械设计制造及其自动化",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "邓继兵-论文10.17_已修改.docx",
+    "bytes": 1201842,
+    "sha256": "7e910eb79d4da6c3d6b5bc993a825b56724b43b641e7eebe3c6618284c5f9fe7"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "指导老师：杨潘\n参考文献近五年的（2022~2026年）并且要在正文中标记标记引用位置，以上标的形式。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": ""
+}

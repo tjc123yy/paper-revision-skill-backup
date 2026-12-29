@@ -31,7 +31,7 @@
     }
   ],
 
-  "_expectTables_comment": "推荐用法：按题注定位关键表格。论文里常有文本框表格（无题注、行数随内容变化），按 body 内序号定位会错位——学生C论文的'表5-1'在 body 表格序号里其实是第 5 张。captionContains 用题注文字前缀即可。",
+  "_expectTables_comment": "推荐用法：按题注定位关键表格。论文里常有文本框表格（无题注、行数随内容变化），按 body 内序号定位会错位——李诚汝论文的'表5-1'在 body 表格序号里其实是第 5 张。captionContains 用题注文字前缀即可。",
   "expectTables": [
     { "label": "表5-1 用例测试情况", "captionContains": "表5-1", "rows": 6 },
     { "label": "表5-2 系统性能测试结果", "captionContains": "表5-2", "rows": 5 }

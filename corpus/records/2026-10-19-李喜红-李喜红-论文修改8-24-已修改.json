@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-19-李喜红-李喜红-论文修改8-24-已修改",
+  "date": "2026-10-19",
+  "student": "李喜红",
+  "major": "机械设计制造及其自动化",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "李喜红-论文修改8.24_已修改.docx",
+    "bytes": 2019730,
+    "sha256": "454834fc9b3256f1285dac8cbbd099d77d75146a7e5628e9128991aec94b3c33"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按导师意见把（二）国内研究现状及发展趋势拆为 1.国内 / 2.国外 两个三级标题；新增国外研究现状正文并引用 3 篇已核实外文文献[16-18]"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2026-10-08-宋秋燕-宋秋燕-降重论文1(3)-已修改",
+  "date": "2026-10-08",
+  "student": "宋秋燕",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "学位论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "宋秋燕-降重论文1(3)_已修改.docx",
+    "bytes": 4711670,
+    "sha256": "02347245d1d6f38a78f91fc61a3e0bec4128d5f1e5a84461dc03c72facb89063"
+  },
+  "comment_count": 6,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "专家 1 评审意见",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 4
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "1. 语句不通，内容空洞、前后功能模块不一致，实现图片模糊、实体图与 E-R 图概念不清，数据表混乱，测试部分缺少测试方法，测试用例图不规范 2. 评审表第一部分未按要求写，第四部分缺少学院审核意见、评审表格式被修改",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "图表一致",
+      "category_id": "figure_table",
+      "category_score": 7
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "专家 2 评审意见",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 4
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "1、目录摘要对应页码为罗马数字 Ⅰ 2、目录页码统一重新排序排序 3、正文页码重新排序 4、“课题研究现状” 改为 “国内外研究现状”，内容对应修改 5、系统设计和实现疏于文字描述，缺乏专业理论和数据支撑 6、添加外文参考文献",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "文献综述",
+      "category_id": "literature_review",
+      "category_score": 5
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "扣分项（汇总两位专家指出的问题）",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "意见标题",
+      "category_id": "opinion_heading",
+      "category_score": 9
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "专家 1：摘要内容写成背景，没有交代清楚研究目的，研究对象 / 研究内容、研究方法以及研究结果，未概括论文的核心内容；有错别字、漏字、多字；语句不通顺、存在语法错误；语言表述模糊、不准确、不专业，语言表达口语化。 专家 2：图片模糊、表格为截图；格式排版不符合学位论文要求；语言表述模糊、不准确、不专业，语言表达口语化；论文结构不完整，如缺乏问题分析、研究过程、结论等",
+      "origin": "docx-body",
+      "source_file": "宋秋燕-2413001205298论文修改意见.docx",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 7
+    }
+  ],
+  "origin_counts": {
+    "docx-body": 6
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "按两位专家8条意见修改；新增外文文献4条；重绘19张图；分节页码重排"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "2026-10-07-徐康-徐康-论文-已修改",
+  "date": "2026-10-07",
+  "student": "徐康",
+  "major": "行政管理",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "徐康-论文_已修改.docx",
+    "bytes": 67912,
+    "sha256": "afafd1a8acee71f75bda6574d50a33076c080b0f086c6896a3772110174923b7"
+  },
+  "comment_count": 7,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "初稿完成后，总体框架完整，材料较充实，但存在以下问题。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "总体评价",
+      "category_id": "general_summary",
+      "category_score": 17
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "一是现状部分描述偏多，缺少数据支撑，建议补充网格数量、网格员人数、事件办结率等具体数据。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 24
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "二是问题与成因部分有重复，如\"权责不清\"在两部分均出现，建议问题写现象、成因写深层原因，加以区分。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "内容删减",
+      "category_id": "content_removal",
+      "category_score": 2
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "三是语言不够精炼，部分段落口语化，需学术化表达。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 5
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "四是参考文献格式不规范，部分条目信息不全。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "参考文献",
+      "category_id": "references",
+      "category_score": 4
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "肯定其调研工作扎实，访谈资料运用较好。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "总体评价",
+      "category_id": "general_summary",
+      "category_score": 14
+    },
+    {
+      "id": "op7",
+      "author": null,
+      "text": "要求按上述意见逐章修改，重点强化论证逻辑，使\"现状—问题—成因—对策\"形成闭环，并注意各章节字数均衡。",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "论证闭环",
+      "category_id": "logic_closure",
+      "category_score": 10
+    }
+  ],
+  "origin_counts": {
+    "txt": 7
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "意见在txt无批注（原文一整段，按一是/二是/三是/四是拆行为语料）；补公开可核实数据+表2-1；现象/成因分离；学术化；文献核验替换3条学位论文；闭环与字数均衡"
+}

@@ -12,13 +12,20 @@
 
     python fix_toc_pages.py 论文.docx out.pdf --body-first-page 5 [--front-first-page 4]
     python fix_toc_pages.py 论文.docx out.pdf --body-first-page 5 --check   # 只校验不写
+    python fix_toc_pages.py 论文.docx out.pdf --body-first-page 5 --toc-styles auto
 
 参数含义（都必须按渲染出的**页脚**确认，不要凭封面/摘要页数推算）：
 
 * ``--body-first-page``：PDF 里"正文第 1 页"是第几页（本次为 5）。
 * ``--front-first-page``：PDF 里罗马数字页码" I "是第几页；不给则视为没有罗马数字前缀页。
+* ``--toc-styles``：目录段落的样式号，逗号分隔；``auto`` 表示**按 PAGEREF 域自动识别**
+  （2026-10-09 王寒露任务新增——默认集合 ``{20,22,15}`` 在该稿只命中 9 个章标题，
+  另外 49 条（样式 19/10）被静默跳过，脚本却报"0 条不一致 PASS"）。
 
-退出码：正常回写后若有条目未定位到 → 1；``--check`` 时 0 表示全部一致。
+**覆盖率自检（陷阱七十二）**：脚本会统计全文含 ``PAGEREF`` 的段落数与本次选中的目录条目数，
+两者不等就报警并以退出码 1 结束——绝不允许"只改了 9 条却说全部一致"。
+
+退出码：``--check`` 时 0 表示全部一致（且无未覆盖的目录条目）；正常回写后有条目未定位到 → 1。
 """
 import argparse
 import os
@@ -112,6 +119,36 @@ def build_entries(root, toc_styles):
     return entries
 
 
+def detect_toc_styles(root):
+    """按 PAGEREF 域自动识别目录段落样式号（--toc-styles auto）。
+
+    只认"段落里同时有 PAGEREF 域与缓存页码 run"的段落，因此不会把正文里
+    顺手引用了书签的段落误判成目录条目。
+    """
+    body = root.find(D.qn('body'))
+    styles = []
+    for p in body:
+        if p.tag != D.qn('p'):
+            continue
+        if not any('PAGEREF' in (ins.text or '')
+                   for ins in p.iter(D.qn('instrText'))):
+            continue
+        st = D.para_style(p)
+        if st and st not in styles:
+            styles.append(st)
+    return styles
+
+
+def count_pageref_paras(root):
+    """全文含 PAGEREF 域的段落数（覆盖率自检的分母）。"""
+    body = root.find(D.qn('body'))
+    n = 0
+    for p in body.iter(D.qn('p')):
+        if any('PAGEREF' in (ins.text or '') for ins in p.iter(D.qn('instrText'))):
+            n += 1
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('docx')
@@ -120,18 +157,46 @@ def main():
                     help='PDF 中"正文第 1 页"的页序号（看页脚确认）')
     ap.add_argument('--front-first-page', type=int, default=None,
                     help='PDF 中罗马数字"I"的页序号；省略表示无前缀页')
-    ap.add_argument('--toc-styles', default=','.join(sorted(DEFAULT_TOC_STYLES)))
+    ap.add_argument('--toc-styles', default=','.join(sorted(DEFAULT_TOC_STYLES)),
+                    help='目录段落样式号（逗号分隔），或 auto 自动识别')
     ap.add_argument('--check', action='store_true', help='只校验不写回')
     args = ap.parse_args()
 
-    toc_styles = set(x.strip() for x in args.toc_styles.split(',') if x.strip())
+    with zipfile.ZipFile(args.docx) as z:
+        root = etree.fromstring(z.read('word/document.xml'))
+
+    if args.toc_styles.strip().lower() == 'auto':
+        detected = detect_toc_styles(root)
+        toc_styles = set(detected)
+        print('自动识别目录样式: %s' % (','.join(detected) or '(无)'))
+    else:
+        toc_styles = set(x.strip() for x in args.toc_styles.split(',') if x.strip())
+    print('使用目录样式: %s' % ','.join(sorted(toc_styles)))
+
     lines, npages = pdf_lines(args.pdf)
     print('PDF 页数: %d' % npages)
 
-    with zipfile.ZipFile(args.docx) as z:
-        root = etree.fromstring(z.read('word/document.xml'))
     entries = build_entries(root, toc_styles)
     print('目录条目: %d' % len(entries))
+
+    # ---- 覆盖率自检：目录条目必须覆盖全文所有 PAGEREF 段落 ----
+    total_ref = count_pageref_paras(root)
+    uncovered = total_ref - len(entries)
+    if uncovered > 0:
+        print('!! 覆盖率不足：全文有 %d 个 PAGEREF 段落，本次只选中 %d 条，'
+              '%d 条被样式过滤漏掉' % (total_ref, len(entries), uncovered))
+        miss = []
+        for p in root.find(D.qn('body')).iter(D.qn('p')):
+            if not any('PAGEREF' in (ins.text or '') for ins in p.iter(D.qn('instrText'))):
+                continue
+            if D.para_style(p) not in toc_styles:
+                st = D.para_style(p) or '(无)'
+                if st not in miss:
+                    miss.append(st)
+        print('   漏掉的样式号: %s  → 用 --toc-styles auto 或把它们补进 --toc-styles'
+              % ','.join(miss))
+    else:
+        print('覆盖率自检: 目录条目 %d / PAGEREF 段落 %d —— 完整' % (len(entries), total_ref))
 
     start = (args.front_first_page or args.body_first_page)
 
@@ -172,15 +237,18 @@ def main():
     print('待更新/不一致条目: %d' % updated)
 
     if args.check:
-        if updated == 0 and not skipped:
-            print('[不动点校验] 全部条目页码已与实测分页一致 —— PASS')
+        if updated == 0 and not skipped and uncovered <= 0:
+            print('[不动点校验] 全部条目页码已与实测分页一致，且无未覆盖条目 —— PASS')
             return 0
+        if uncovered > 0:
+            print('[不动点校验] FAIL：有 %d 个 PAGEREF 段落未被 --toc-styles 选中，'
+                  '本次校验不成立' % uncovered)
         print('[不动点校验] 仍有 %d 条不一致 —— FAIL' % (updated + len(skipped)))
         return 1
 
     D.save_root(args.docx, args.docx, root)
     print('已写回:', args.docx)
-    return 0 if not skipped else 1
+    return 0 if (not skipped and uncovered <= 0) else 1
 
 
 if __name__ == '__main__':

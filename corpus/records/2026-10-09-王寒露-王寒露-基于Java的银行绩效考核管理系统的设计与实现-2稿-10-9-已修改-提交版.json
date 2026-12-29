@@ -1,0 +1,28 @@
+{
+  "id": "2026-10-09-王寒露-王寒露-基于Java的银行绩效考核管理系统的设计与实现-2稿-10-9-已修改-提交版",
+  "date": "2026-10-09",
+  "student": "王寒露",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": null,
+  "ptype": null,
+  "source": "workspace-docx",
+  "docx": {
+    "name": "王寒露-基于Java的银行绩效考核管理系统的设计与实现_2稿_10.9_已修改_提交版.docx",
+    "bytes": 2315128,
+    "sha256": "cec5658fc0a1505bbbb70c657e3bd237f34d0367101d7458962febfbeb4eafc2"
+  },
+  "comment_count": 0,
+  "comments": [],
+  "origin_counts": {},
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "26条批注全部闭环；交付两版：核查版（保留批注）+提交版（无批注，strip_comments.py 纯减法生成）；图5.6重新截图；参考文献自动编号改手工[1]-[16]；6.1扩写为4段；摘要/目录罗马页码。任务脚本 tasks/wanghanlu_20261009.py 28项全通过"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-07-许峻华-降后文件-降重复率-许峻华-论文-终稿-20261004195842A539-已修改",
+  "date": "2026-10-07",
+  "student": "许峻华",
+  "major": "计算机科学与技术",
+  "major_source": "explicit",
+  "level": "本科",
+  "ptype": "毕业论文",
+  "source": "workspace-docx",
+  "docx": {
+    "name": "降后文件_降重复率_许峻华-论文-终稿_20261004195842A539_已修改.docx",
+    "bytes": 3701317,
+    "sha256": "42b22344fdc3a26ffc9858e2f4bd9d672446073c9360efd441249fc82195fa34"
+  },
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "﻿表4-1到表4-4，表6-1，表6-2这些表格的查重重复率太高了，帮我想办法替换",
+      "origin": "txt",
+      "source_file": "opinions_split.txt",
+      "section": null,
+      "category": "查重",
+      "category_id": "plagiarism",
+      "category_score": 5
+    }
+  ],
+  "origin_counts": {
+    "txt": 1
+  },
+  "commentMarkers": {
+    "commentRangeStart": 0,
+    "commentRangeEnd": 0,
+    "commentReference": 0
+  },
+  "verification": {
+    "exit": 0,
+    "passed": true
+  },
+  "notes": "修改10.7：重写表4-1~4-4（数据字典）与表6-1/6-2（测试表）降低查重；六列并五列、表6-1扩为四列、统一三线表、拆vMerge；新增scripts/rewrite_tables.py；结构不变量与正文194段零改动"
+}

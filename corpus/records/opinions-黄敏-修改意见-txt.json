@@ -1,0 +1,87 @@
+{
+  "id": "opinions-黄敏-修改意见-txt",
+  "date": null,
+  "student": "黄敏",
+  "major": "计算机科学与技术",
+  "major_source": "sibling-paper:cover",
+  "level": null,
+  "ptype": null,
+  "source": "opinion-intake",
+  "docx": null,
+  "comment_count": 6,
+  "comments": [
+    {
+      "id": "op1",
+      "author": null,
+      "text": "论文功能模块清晰、截图详实，基本达到本科毕业论文要求。但存在以下问题需重点修改：",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "总体评价",
+      "category_id": "general_summary",
+      "category_score": 15
+    },
+    {
+      "id": "op2",
+      "author": null,
+      "text": "一、术语使用错误。 全文多处将“资讯”误写为“咨询”，如摘要、绪论、系统概述中均出现“游戏咨询信息”的表述。论文题目为“游戏资讯信息系统”，“资讯”（news/information）与“ 咨询”（consultation）含义完全不同，须全文统一修正为“资讯”。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "表述与语气",
+      "category_id": "wording",
+      "category_score": 2
+    },
+    {
+      "id": "op3",
+      "author": null,
+      "text": "二、技术描述前后矛盾。 第2章专门介绍了JSP技术，但系统实际使用的前端技术为HTML/CSS/JavaScript，后端为Spring Boot，结论中也写明“采用了Spring Boot”，JSP介绍与系统实际技术栈不符，建议替换为实际使用的技术介绍。第4章“系统规划”中称使用Spring MVC框架，但结论中又称使用Spring Boot，前后表述需统一。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "结论与展望",
+      "category_id": "conclusion",
+      "category_score": 2
+    },
+    {
+      "id": "op4",
+      "author": null,
+      "text": "三、数据库表结构设计不规范。 分类信息表中“catalog_miaoshu”字段说明为“类别编号”，但字段名意为“描述”，且另有“catalog_del”字段说明为“价格”，字段名与说明明显不匹配。此外，所有varchar字段长度均设为50，时间字段用varchar存储，建议根据实际数据长度合理设置字段类型和长度。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    },
+    {
+      "id": "op5",
+      "author": null,
+      "text": "四、测试章节内容混乱。 第6章测试部分大量篇幅展示的是系统功能界面截图（如游戏资讯管理、轮播图管理、热门游戏排行等），而非测试用例和测试结果分析，混淆了“功能展示”与“功能测试”的区别。建议精简截图，补充结构化的测试用例表。",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "测试完整性",
+      "category_id": "testing",
+      "category_score": 8
+    },
+    {
+      "id": "op6",
+      "author": null,
+      "text": "五、绪论与系统概述内容不符。 绪论“系统概述”中称系统“采用了数据挖掘和机器学习技术，通过分析用户历史行为，提供更准确、个性化的游戏推荐服务”，但系统实际功能中并无任何推荐模块，该表述与系统实际功能严重不符，须删除或改为后续展望。\n按照老师要求修改",
+      "origin": "txt",
+      "source_file": "修改意见.txt",
+      "section": null,
+      "category": "数据支撑",
+      "category_id": "data_support",
+      "category_score": 2
+    }
+  ],
+  "origin_counts": {
+    "txt": 6
+  },
+  "pending": [],
+  "opinion_dir": "黄敏\\修改意见.txt",
+  "verification": null,
+  "notes": "来自意见目标 黄敏\\修改意见.txt"
+}

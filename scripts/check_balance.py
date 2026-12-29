@@ -29,6 +29,8 @@ import os
 import re
 import sys
 
+from lxml import etree
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import docxlib as D  # noqa: E402
@@ -37,6 +39,7 @@ ASCII_QUOTES = ('"', "'")
 # 半角标点后紧跟汉字，是"中英文标点混用"的典型形态（英文缩写、数字后接汉字不算）
 HALF_PUNCT = re.compile(r'([,;:!?])(?=[\u4e00-\u9fff])')
 REF_RE = re.compile(r'^\[(\d+)\]')
+REF_HEAD_RE = re.compile(r'^参考文献\s*$')
 
 
 def pick_chapter_style(z, root, override):
@@ -83,7 +86,7 @@ def main():
     ap.add_argument('--strict-balance', action='store_true',
                     help='把"章节字数失衡"也当失败项；默认只作提示（不同模板的章标题'
                          '样式常混入声明页/封面等伪标题，硬判会误报，见 SKILL 陷阱十三）')
-    ap.add_argument('--exclude', default='摘要,Abstract,目录,参考文献,致谢,结语,附录,声明,授权,承诺,封面',
+    ap.add_argument('--exclude', default='摘要,Abstract,目录,参考文献,致谢,结语,引言,前言,附录,声明,授权,承诺,封面',
                     help='不计入"章节字数均衡"比对的章标题关键字（逗号分隔）；'
                          '前置/后置部分与结语本就不参与正文均衡')
     ap.add_argument('--json', action='store_true')
@@ -95,12 +98,60 @@ def main():
     paras = [el for el in body if el.tag == D.qn('p')]
     texts = [D.get_text(p) for p in paras]
 
+    # 参考文献区间：GB/T 7714 要求条目内用半角标点（"陈金,缪宇."）与半角出版地冒号
+    # （"广州:广东财经大学"），不能按"中英文标点混用"判错，故标点检查要跳过这一段。
+    ref_start = None
+    for i, t in enumerate(texts):
+        if REF_HEAD_RE.match(t.strip()):
+            ref_start = i
+            break
+    if ref_start is None:
+        for i, t in enumerate(texts):
+            if REF_RE.match(t.strip()):
+                ref_start = i
+                break
+    body_texts = texts[:ref_start] if ref_start is not None else texts
+    notes_pre = None
+
+    # 参考文献自动编号（WPS 常用 lvlText="[%1]"），文字里看不到 [n]，要按 numPr 识别
+    auto_num_ids = set()
+    ref_auto_ids = []
+    if ref_start is not None:
+        try:
+            numbering = etree.fromstring(z.read('word/numbering.xml'))
+            auto_abs = set()
+            for an in numbering.iter(D.qn('abstractNum')):
+                for lvl in an.iter(D.qn('lvl')):
+                    lt = lvl.find(D.qn('lvlText'))
+                    if lt is not None and (lt.get(D.qn('val')) or '').strip() == '[%1]':
+                        auto_abs.add(an.get(D.qn('abstractNumId')))
+            for num in numbering.iter(D.qn('num')):
+                ab = num.find(D.qn('abstractNumId'))
+                if ab is not None and ab.get(D.qn('val')) in auto_abs:
+                    auto_num_ids.add(num.get(D.qn('numId')))
+            for p in paras[ref_start + 1:]:
+                if not D.get_text(p).strip():
+                    continue
+                ppr = p.find(D.qn('pPr'))
+                numpr = ppr.find(D.qn('numPr')) if ppr is not None else None
+                nid = None
+                if numpr is not None and numpr.find(D.qn('numId')) is not None:
+                    nid = numpr.find(D.qn('numId')).get(D.qn('val'))
+                ref_auto_ids.append(nid)
+        except Exception as e:  # 编号部件缺失/异常时不影响其余检查
+            notes_pre = '自动编号识别跳过: %s' % e
+            ref_auto_ids = []
+    else:
+        notes_pre = None
+
     sid = pick_chapter_style(z, root, args.chapter_style)
     chapters = [p for p in paras if sid is not None and D.para_style(p) == sid]
     if not chapters:
         chapters = outline0(root)
 
     problems, notes = [], []
+    if notes_pre:
+        notes.append(notes_pre)
 
     # --- 1. 章节字数 ---
     idx = [paras.index(p) for p in chapters]
@@ -135,8 +186,8 @@ def main():
                 notes.append('正文各章字数均衡: 最大/最小相差 %.0f%%（上限 %.0f%%）'
                              % (ratio * 100, args.tolerance * 100))
 
-    # --- 2. ASCII 直引号 / 半角标点 ---
-    joined = '\n'.join(texts)
+    # --- 2. ASCII 直引号 / 半角标点（只查正文，参考文献条目按 GB/T 7714 用半角标点）---
+    joined = '\n'.join(body_texts)
     ascii_q = sum(joined.count(c) for c in ASCII_QUOTES)
     if ascii_q:
         problems.append('正文存在 %d 个 ASCII 直引号（应使用中文弯引号 “ ”）' % ascii_q)
@@ -147,7 +198,7 @@ def main():
         notes.append('中英文标点规范: 无 ASCII 直引号、无半角标点后接汉字')
 
     # --- 3. 上标引用编号 ---
-    nums, empty = D.superscript_numbers(root)
+    nums, empty, field_runs = D.superscript_detail(root)
     order, seen = [], set()
     for n in nums:
         if n not in seen:
@@ -155,6 +206,8 @@ def main():
             order.append(n)
     if empty:
         problems.append('存在 %d 个空文本上标' % empty)
+    if field_runs:
+        notes.append('另有 %d 个域结构上标 run（REF/PAGEREF 域标记，无文本，正常）' % field_runs)
     if nums:
         if order != list(range(1, len(order) + 1)):
             problems.append('上标编号首次出现顺序不是 1..N 递增: %s' % order)
@@ -167,6 +220,12 @@ def main():
     # --- 4. 参考文献编号 ---
     refs = [t.strip() for t in texts if REF_RE.match(t.strip())]
     ref_nums = [int(REF_RE.match(t).group(1)) for t in refs]
+    if ref_auto_ids and all(n in auto_num_ids for n in ref_auto_ids):
+        notes.append('参考文献 %d 条，使用 Word 自动编号（lvlText="[%%1]"），编号 [1]..[%d]'
+                     % (len(ref_auto_ids), len(ref_auto_ids)))
+    elif ref_auto_ids:
+        problems.append('参考文献自动编号 numId 不在"[%%1]"编号定义内: %s'
+                        % sorted(set(x for x in ref_auto_ids if x is not None)))
     if ref_nums:
         if ref_nums != list(range(1, len(ref_nums) + 1)):
             problems.append('参考文献编号不连续: %s' % ref_nums)
